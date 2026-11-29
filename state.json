@@ -1,25 +1,25 @@
 {
   "schema_version": 7,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-29",
   "window_days": 90,
   "trading_mode": "paper",
   "first_trading_day": "2026-10-19",
   "live_since": null,
   "summary": {
     "latest_holdings_count": 1,
-    "today_return_pct": 0.0998,
-    "today_realized_pl_pct": 0.0,
+    "today_return_pct": 3.0303,
+    "today_realized_pl_pct": null,
     "month_return_pct": 0.5146,
     "month_realized_pl_pct": null,
     "realized_pl_30d_pct": null,
-    "cycles_30d": 66,
+    "cycles_30d": 60,
     "cycles_held_30d": 2,
-    "orders_sent_30d": 13,
-    "fills_30d": 13,
-    "avg_slippage_bps_30d": -10.14648550064596,
+    "orders_sent_30d": 10,
+    "fills_30d": 10,
+    "avg_slippage_bps_30d": 6.556917355959659,
     "strategy_version": 1,
     "month_cash_flow_adjusted_return_pct": 0.5146,
-    "today_cash_flow_adjusted_return_pct": 0.0998
+    "today_cash_flow_adjusted_return_pct": null
   },
   "strategy": {
     "version": 1,
@@ -905,22 +905,22 @@
     }
   ],
   "llm_usage_30d": {
-    "input_tokens": 1665083,
-    "output_tokens": 83200,
-    "calls": 52,
-    "cost_usd_estimate": 2.0811,
+    "input_tokens": 1523146,
+    "output_tokens": 78122,
+    "calls": 49,
+    "cost_usd_estimate": 1.9138,
     "by_event": {
       "trade_review": {
-        "calls": 28,
-        "input_tokens": 346531,
-        "output_tokens": 35539,
-        "cost_usd": 0.5242
+        "calls": 27,
+        "input_tokens": 334244,
+        "output_tokens": 34594,
+        "cost_usd": 0.5072
       },
       "reflection": {
-        "calls": 23,
-        "input_tokens": 1310194,
-        "output_tokens": 47095,
-        "cost_usd": 1.5457
+        "calls": 21,
+        "input_tokens": 1180544,
+        "output_tokens": 42962,
+        "cost_usd": 1.3954
       },
       "strategy_update_rejected": {
         "calls": 1,
@@ -941,14 +941,14 @@
   },
   "decision_stats_30d": {
     "window_days": 30,
-    "cycles": 69,
-    "trade_reviews": 28,
-    "approved": 15,
+    "cycles": 63,
+    "trade_reviews": 27,
+    "approved": 14,
     "rejected": 26,
     "modified": 1,
-    "drift_holds": 37,
+    "drift_holds": 31,
     "volatility_skips": 0,
-    "backtest_gate_failed": 67,
+    "backtest_gate_failed": 61,
     "stop_loss_triggered": 0
   },
   "backtest_comparison": {
@@ -1492,8 +1492,8 @@
       "068270": "[2026-11-27 시황] 외인·기관 모두 5일 순매수 진행 중 (외인 +159,161주, 기관 +421,046주); 오늘 광폭 상승장에서 수급 강세 지속"
     },
     "per_symbol_notes_en": {},
-    "rationale_kr": "[2026-11-27 KIS 분봉 · 전 거래일 종가 대비] KOSPI +4.33% (15:30 KST) · KOSDAQ +8.12% (15:30 KST)\nS&P 500 -0.25% (2026-11-25 미국 정규장 종가, KIS) · Nasdaq Composite -0.62% (2026-11-25 미국 정규장 종가, KIS) · DJIA +0.33% (2026-11-25 미국 정규장 종가, KIS)\n[2026-11-27 시황] 직전 거래일 종가 대비 — KOSPI +4.33% (2026-11-27T15:30:00+09:00 분봉, KIS) · KOSDAQ +8.12% (2026-11-27T15:30:00+09:00 분봉, KIS) · S&P 500 -0.25% (2026-11-25 미국 정규장 종가, KIS) · Nasdaq Composite -0.62% (2026-11-25 미국 정규장 종가, KIS) · DJIA +0.33% (2026-11-25 미국 정규장 종가, KIS)",
-    "rationale_en": "[2026-11-27 KIS minute bars vs previous close] KOSPI +4.33% (15:30 KST) · KOSDAQ +8.12% (15:30 KST)\nS&P 500 -0.25% (2026-11-25 US session close, KIS) · Nasdaq Composite -0.62% (2026-11-25 US session close, KIS) · DJIA +0.33% (2026-11-25 US session close, KIS)\n[2026-11-27 report] Versus previous close — KOSPI +4.33% (2026-11-27T15:30:00+09:00 minute bar, KIS) · KOSDAQ +8.12% (2026-11-27T15:30:00+09:00 minute bar, KIS) · S&P 500 -0.25% (2026-11-25 US session close, KIS) · Nasdaq Composite -0.62% (2026-11-25 US session close, KIS) · DJIA +0.33% (2026-11-25 US session close, KIS)",
+    "rationale_kr": "[2026-11-29 KIS 분봉 · 전 거래일 종가 대비] KOSPI 미확인 · KOSDAQ 미확인\nS&P 500 +1.60% (2026-11-27 미국 정규장 종가, KIS) · Nasdaq Composite +2.31% (2026-11-27 미국 정규장 종가, KIS) · DJIA +1.18% (2026-11-27 미국 정규장 종가, KIS)\n[2026-11-27 시황] 직전 거래일 종가 대비 — KOSPI +4.33% (2026-11-27T15:30:00+09:00 분봉, KIS) · KOSDAQ +8.12% (2026-11-27T15:30:00+09:00 분봉, KIS) · S&P 500 -0.25% (2026-11-25 미국 정규장 종가, KIS) · Nasdaq Composite -0.62% (2026-11-25 미국 정규장 종가, KIS) · DJIA +0.33% (2026-11-25 미국 정규장 종가, KIS)",
+    "rationale_en": "[2026-11-29 KIS minute bars vs previous close] KOSPI unavailable · KOSDAQ unavailable\nS&P 500 +1.60% (2026-11-27 US session close, KIS) · Nasdaq Composite +2.31% (2026-11-27 US session close, KIS) · DJIA +1.18% (2026-11-27 US session close, KIS)\n[2026-11-27 report] Versus previous close — KOSPI +4.33% (2026-11-27T15:30:00+09:00 minute bar, KIS) · KOSDAQ +8.12% (2026-11-27T15:30:00+09:00 minute bar, KIS) · S&P 500 -0.25% (2026-11-25 US session close, KIS) · Nasdaq Composite -0.62% (2026-11-25 US session close, KIS) · DJIA +0.33% (2026-11-25 US session close, KIS)",
     "input_tokens": 25441,
     "output_tokens": 4402,
     "iterations": 2,
@@ -1571,27 +1571,27 @@
     "news_sources_total": 20,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-11-27T16:43:23",
+  "generated_at": "2026-11-29T18:37:44",
   "canary": {
-    "as_of": "2026-11-27",
-    "generated_at": "2026-11-27T16:36:02",
+    "as_of": "2026-11-29",
+    "generated_at": "2026-11-29T18:34:43",
     "first_trading_day": "2026-09-14",
-    "live_since": "2026-08-31",
+    "live_since": "2026-09-01",
     "summary": {
       "latest_holdings_count": 1,
-      "today_return_pct": -0.0448,
-      "today_realized_pl_pct": 0.0,
+      "today_return_pct": 0.8173,
+      "today_realized_pl_pct": null,
       "month_return_pct": 0.0672,
       "month_realized_pl_pct": -0.6547,
-      "realized_pl_30d_pct": -1.7397,
-      "cycles_30d": 66,
-      "cycles_held_30d": 65,
-      "orders_sent_30d": 1,
-      "fills_30d": 2,
+      "realized_pl_30d_pct": -0.6356,
+      "cycles_30d": 60,
+      "cycles_held_30d": 60,
+      "orders_sent_30d": 0,
+      "fills_30d": 1,
       "avg_slippage_bps_30d": 0.0,
       "strategy_version": 0,
       "month_cash_flow_adjusted_return_pct": 0.0672,
-      "today_cash_flow_adjusted_return_pct": -0.0448
+      "today_cash_flow_adjusted_return_pct": null
     },
     "portfolio_index": [
       {
@@ -2362,14 +2362,14 @@
     },
     "decision_stats_30d": {
       "window_days": 30,
-      "cycles": 69,
-      "trade_reviews": 1,
-      "approved": 1,
-      "rejected": 3,
+      "cycles": 63,
+      "trade_reviews": 0,
+      "approved": 0,
+      "rejected": 0,
       "modified": 0,
       "drift_holds": 0,
       "volatility_skips": 0,
-      "backtest_gate_failed": 68,
+      "backtest_gate_failed": 63,
       "stop_loss_triggered": 0
     },
     "account": "canary",
