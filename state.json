@@ -7,19 +7,19 @@
   "live_since": null,
   "summary": {
     "latest_holdings_count": 3,
-    "today_return_pct": -0.1375,
+    "today_return_pct": -0.0717,
     "today_realized_pl_pct": 0.0,
-    "month_return_pct": -0.0838,
+    "month_return_pct": -0.0179,
     "month_realized_pl_pct": null,
     "realized_pl_30d_pct": null,
-    "cycles_30d": 64,
+    "cycles_30d": 66,
     "cycles_held_30d": 2,
     "orders_sent_30d": 12,
     "fills_30d": 12,
-    "avg_slippage_bps_30d": 12.108494653078566,
+    "avg_slippage_bps_30d": 13.80508113761639,
     "strategy_version": 1,
-    "month_cash_flow_adjusted_return_pct": -0.0838,
-    "today_cash_flow_adjusted_return_pct": -0.1375
+    "month_cash_flow_adjusted_return_pct": -0.0179,
+    "today_cash_flow_adjusted_return_pct": -0.0717
   },
   "strategy": {
     "version": 1,
@@ -199,7 +199,7 @@
     },
     {
       "date": "2026-12-02",
-      "index_value": 100.1764,
+      "index_value": 100.2424,
       "holdings_count": null
     }
   ],
@@ -462,7 +462,7 @@
     },
     {
       "date": "2026-12-02",
-      "return_pct": -0.1375,
+      "return_pct": -0.0717,
       "realized_pl_pct": 0.0,
       "external_cash_flow": false,
       "return_method": "cash_flow_adjusted_daily_return",
@@ -522,7 +522,7 @@
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
       "trading_days": 3,
-      "return_pct": -0.0616,
+      "return_pct": 0.0043,
       "realized_pl_pct": 0.0,
       "excluded_days": 0
     }
@@ -546,7 +546,7 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -0.0838,
+      "return_pct": -0.0179,
       "realized_pl_pct": null,
       "trading_days": 2,
       "external_cash_flow": false,
@@ -564,17 +564,17 @@
     {
       "symbol": "008930",
       "name": "한미사이언스",
-      "return_pct": -1.1364
+      "return_pct": -0.8117
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": 3.0303
+      "return_pct": 3.7296
     },
     {
       "symbol": "145020",
       "name": "휴젤",
-      "return_pct": 0.1224
+      "return_pct": 0.8568
     }
   ],
   "per_symbol_returns": [
@@ -592,8 +592,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": 3.0303,
-      "total_return_pct": 3.0303,
+      "current_return_pct": 3.7296,
+      "total_return_pct": 3.7296,
       "still_held": true,
       "buy_count": 2,
       "sell_count": 0
@@ -602,8 +602,8 @@
       "symbol": "145020",
       "name": "휴젤",
       "realized_return_pct": null,
-      "current_return_pct": 0.1224,
-      "total_return_pct": 0.1224,
+      "current_return_pct": 0.8568,
+      "total_return_pct": 0.8568,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -629,6 +629,16 @@
       "sell_count": 1
     },
     {
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "realized_return_pct": null,
+      "current_return_pct": -0.8117,
+      "total_return_pct": -0.8117,
+      "still_held": true,
+      "buy_count": 2,
+      "sell_count": 0
+    },
+    {
       "symbol": "131290",
       "name": "티에스이",
       "realized_return_pct": -1.6393,
@@ -637,16 +647,6 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
-    },
-    {
-      "symbol": "008930",
-      "name": "한미사이언스",
-      "realized_return_pct": null,
-      "current_return_pct": -1.1364,
-      "total_return_pct": -2.2801,
-      "still_held": true,
-      "buy_count": 1,
-      "sell_count": 0
     },
     {
       "symbol": "000250",
@@ -701,13 +701,25 @@
   ],
   "recent_trades": [
     {
+      "ts": "2026-12-02T15:45:00",
+      "order_no": "0000014108",
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "side": "buy",
+      "average_filled_price": 61800,
+      "current_price": 61100,
+      "order_date": "20261202",
+      "order_time": "095930",
+      "cancelled": false
+    },
+    {
       "ts": "2026-12-01T15:45:00",
       "order_no": "0000016135",
       "symbol": "008930",
       "name": "한미사이언스",
       "side": "buy",
       "average_filled_price": 61400,
-      "current_price": 60900,
+      "current_price": 61100,
       "order_date": "20261201",
       "order_time": "100240",
       "cancelled": false
@@ -719,7 +731,7 @@
       "name": "휴젤",
       "side": "buy",
       "average_filled_price": 204250,
-      "current_price": 204500,
+      "current_price": 206000,
       "order_date": "20261130",
       "order_time": "095223",
       "cancelled": false
@@ -743,7 +755,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 221000,
+      "current_price": 222500,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -755,7 +767,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 221000,
+      "current_price": 222500,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -978,16 +990,16 @@
     }
   ],
   "llm_usage_30d": {
-    "input_tokens": 1653394,
-    "output_tokens": 83992,
-    "calls": 53,
-    "cost_usd_estimate": 2.0734,
+    "input_tokens": 1680212,
+    "output_tokens": 87090,
+    "calls": 55,
+    "cost_usd_estimate": 2.1157,
     "by_event": {
       "trade_review": {
-        "calls": 29,
-        "input_tokens": 358735,
-        "output_tokens": 36710,
-        "cost_usd": 0.5423
+        "calls": 31,
+        "input_tokens": 385553,
+        "output_tokens": 39808,
+        "cost_usd": 0.5846
       },
       "reflection": {
         "calls": 23,
@@ -1014,14 +1026,14 @@
   },
   "decision_stats_30d": {
     "window_days": 30,
-    "cycles": 67,
-    "trade_reviews": 29,
+    "cycles": 69,
+    "trade_reviews": 31,
     "approved": 15,
-    "rejected": 27,
+    "rejected": 31,
     "modified": 2,
-    "drift_holds": 35,
+    "drift_holds": 37,
     "volatility_skips": 0,
-    "backtest_gate_failed": 65,
+    "backtest_gate_failed": 67,
     "stop_loss_triggered": 0
   },
   "backtest_comparison": {
@@ -1029,7 +1041,7 @@
     "backtest_recent_return_pct": -1.798,
     "backtest_recent_sharpe": -0.5548,
     "gap_pct": 2.1124,
-    "last_backtest_at": "2026-12-02T09:52:08",
+    "last_backtest_at": "2026-12-02T14:51:27",
     "backtest_window_days": 180,
     "universe_source": "full-listed",
     "universe_size": 298,
@@ -1045,7 +1057,7 @@
       },
       {
         "date": "2026-06-09",
-        "index_value": 102.5703
+        "index_value": 102.5704
       },
       {
         "date": "2026-06-10",
@@ -1057,79 +1069,79 @@
       },
       {
         "date": "2026-06-12",
-        "index_value": 102.4695
+        "index_value": 102.4696
       },
       {
         "date": "2026-06-15",
-        "index_value": 104.1087
+        "index_value": 104.1088
       },
       {
         "date": "2026-06-16",
-        "index_value": 105.7325
+        "index_value": 105.7327
       },
       {
         "date": "2026-06-17",
-        "index_value": 105.9463
+        "index_value": 105.9465
       },
       {
         "date": "2026-06-18",
-        "index_value": 106.1092
+        "index_value": 106.1093
       },
       {
         "date": "2026-06-19",
-        "index_value": 105.8894
+        "index_value": 105.8896
       },
       {
         "date": "2026-06-22",
-        "index_value": 106.3447
+        "index_value": 106.3449
       },
       {
         "date": "2026-06-23",
-        "index_value": 103.3914
+        "index_value": 103.3915
       },
       {
         "date": "2026-06-24",
-        "index_value": 103.3252
+        "index_value": 103.3253
       },
       {
         "date": "2026-06-25",
-        "index_value": 105.2313
+        "index_value": 105.2315
       },
       {
         "date": "2026-06-26",
-        "index_value": 104.1821
+        "index_value": 104.1822
       },
       {
         "date": "2026-06-29",
-        "index_value": 103.7258
+        "index_value": 103.7259
       },
       {
         "date": "2026-06-30",
-        "index_value": 104.9916
+        "index_value": 104.9918
       },
       {
         "date": "2026-07-01",
-        "index_value": 105.174
+        "index_value": 105.1741
       },
       {
         "date": "2026-07-02",
-        "index_value": 102.2718
+        "index_value": 102.2719
       },
       {
         "date": "2026-07-03",
-        "index_value": 102.3274
+        "index_value": 102.3275
       },
       {
         "date": "2026-07-06",
-        "index_value": 101.8738
+        "index_value": 101.8739
       },
       {
         "date": "2026-07-07",
-        "index_value": 102.7238
+        "index_value": 102.7239
       },
       {
         "date": "2026-07-08",
-        "index_value": 102.081
+        "index_value": 102.0811
       },
       {
         "date": "2026-07-09",
@@ -1157,7 +1169,7 @@
       },
       {
         "date": "2026-07-20",
-        "index_value": 98.4696
+        "index_value": 98.4695
       },
       {
         "date": "2026-07-21",
@@ -1185,19 +1197,19 @@
       },
       {
         "date": "2026-07-29",
-        "index_value": 97.5195
+        "index_value": 97.5194
       },
       {
         "date": "2026-07-30",
-        "index_value": 96.5258
+        "index_value": 96.5257
       },
       {
         "date": "2026-07-31",
-        "index_value": 96.2394
+        "index_value": 96.2393
       },
       {
         "date": "2026-08-03",
-        "index_value": 96.2948
+        "index_value": 96.2947
       },
       {
         "date": "2026-08-04",
@@ -1209,7 +1221,7 @@
       },
       {
         "date": "2026-08-06",
-        "index_value": 101.9466
+        "index_value": 101.9467
       },
       {
         "date": "2026-08-07",
@@ -1217,15 +1229,15 @@
       },
       {
         "date": "2026-08-10",
-        "index_value": 101.6484
+        "index_value": 101.6485
       },
       {
         "date": "2026-08-11",
-        "index_value": 102.045
+        "index_value": 102.0451
       },
       {
         "date": "2026-08-12",
-        "index_value": 102.3702
+        "index_value": 102.3703
       },
       {
         "date": "2026-08-13",
@@ -1233,15 +1245,15 @@
       },
       {
         "date": "2026-08-14",
-        "index_value": 104.4546
+        "index_value": 104.4547
       },
       {
         "date": "2026-08-18",
-        "index_value": 103.8701
+        "index_value": 103.8702
       },
       {
         "date": "2026-08-19",
-        "index_value": 102.9653
+        "index_value": 102.9654
       },
       {
         "date": "2026-08-20",
@@ -1253,15 +1265,15 @@
       },
       {
         "date": "2026-08-24",
-        "index_value": 104.2549
+        "index_value": 104.255
       },
       {
         "date": "2026-08-25",
-        "index_value": 102.554
+        "index_value": 102.5541
       },
       {
         "date": "2026-08-26",
-        "index_value": 103.0437
+        "index_value": 103.0438
       },
       {
         "date": "2026-08-27",
@@ -1269,31 +1281,31 @@
       },
       {
         "date": "2026-08-28",
-        "index_value": 103.6869
+        "index_value": 103.687
       },
       {
         "date": "2026-08-31",
-        "index_value": 103.1903
+        "index_value": 103.1904
       },
       {
         "date": "2026-09-01",
-        "index_value": 103.0725
+        "index_value": 103.0726
       },
       {
         "date": "2026-09-02",
-        "index_value": 102.6327
+        "index_value": 102.6328
       },
       {
         "date": "2026-09-03",
-        "index_value": 103.2959
+        "index_value": 103.296
       },
       {
         "date": "2026-09-04",
-        "index_value": 103.4056
+        "index_value": 103.4057
       },
       {
         "date": "2026-09-07",
-        "index_value": 103.7546
+        "index_value": 103.7547
       },
       {
         "date": "2026-09-08",
@@ -1301,39 +1313,39 @@
       },
       {
         "date": "2026-09-09",
-        "index_value": 102.9086
+        "index_value": 102.9087
       },
       {
         "date": "2026-09-10",
-        "index_value": 103.0532
+        "index_value": 103.0533
       },
       {
         "date": "2026-09-11",
-        "index_value": 102.8916
+        "index_value": 102.8917
       },
       {
         "date": "2026-09-14",
-        "index_value": 102.1676
+        "index_value": 102.1677
       },
       {
         "date": "2026-09-15",
-        "index_value": 102.3719
+        "index_value": 102.372
       },
       {
         "date": "2026-09-16",
-        "index_value": 102.3569
+        "index_value": 102.357
       },
       {
         "date": "2026-09-17",
-        "index_value": 102.9822
+        "index_value": 102.9823
       },
       {
         "date": "2026-09-18",
-        "index_value": 101.7406
+        "index_value": 101.7407
       },
       {
         "date": "2026-09-21",
-        "index_value": 102.9443
+        "index_value": 102.9444
       },
       {
         "date": "2026-09-22",
@@ -1341,39 +1353,39 @@
       },
       {
         "date": "2026-09-23",
-        "index_value": 101.8645
+        "index_value": 101.8646
       },
       {
         "date": "2026-09-28",
-        "index_value": 103.3145
+        "index_value": 103.3146
       },
       {
         "date": "2026-09-29",
-        "index_value": 103.6915
+        "index_value": 103.6916
       },
       {
         "date": "2026-09-30",
-        "index_value": 103.0024
+        "index_value": 103.0025
       },
       {
         "date": "2026-10-01",
-        "index_value": 103.3883
+        "index_value": 103.3884
       },
       {
         "date": "2026-10-02",
-        "index_value": 103.4532
+        "index_value": 103.4533
       },
       {
         "date": "2026-10-06",
-        "index_value": 103.3639
+        "index_value": 103.364
       },
       {
         "date": "2026-10-07",
-        "index_value": 103.2675
+        "index_value": 103.2676
       },
       {
         "date": "2026-10-08",
-        "index_value": 103.3926
+        "index_value": 103.3927
       },
       {
         "date": "2026-10-12",
@@ -1385,143 +1397,143 @@
       },
       {
         "date": "2026-10-14",
-        "index_value": 99.0138
+        "index_value": 99.0137
       },
       {
         "date": "2026-10-15",
-        "index_value": 95.0164
+        "index_value": 95.0162
       },
       {
         "date": "2026-10-16",
-        "index_value": 95.9486
+        "index_value": 95.9484
       },
       {
         "date": "2026-10-19",
-        "index_value": 95.8498
+        "index_value": 95.8497
       },
       {
         "date": "2026-10-20",
-        "index_value": 94.0474
+        "index_value": 94.0472
       },
       {
         "date": "2026-10-21",
-        "index_value": 94.6284
+        "index_value": 94.6283
       },
       {
         "date": "2026-10-22",
-        "index_value": 92.8609
+        "index_value": 92.8607
       },
       {
         "date": "2026-10-23",
-        "index_value": 92.3832
+        "index_value": 92.383
       },
       {
         "date": "2026-10-26",
-        "index_value": 89.3489
+        "index_value": 89.3486
       },
       {
         "date": "2026-10-27",
-        "index_value": 89.672
+        "index_value": 89.6716
       },
       {
         "date": "2026-10-28",
-        "index_value": 89.5311
+        "index_value": 89.5308
       },
       {
         "date": "2026-10-29",
-        "index_value": 89.7334
+        "index_value": 89.7331
       },
       {
         "date": "2026-10-30",
-        "index_value": 90.3895
+        "index_value": 90.3892
       },
       {
         "date": "2026-11-02",
-        "index_value": 90.434
+        "index_value": 90.4337
       },
       {
         "date": "2026-11-03",
-        "index_value": 90.2734
+        "index_value": 90.2731
       },
       {
         "date": "2026-11-04",
-        "index_value": 90.1238
+        "index_value": 90.1235
       },
       {
         "date": "2026-11-05",
-        "index_value": 90.2211
+        "index_value": 90.2208
       },
       {
         "date": "2026-11-06",
-        "index_value": 90.236
+        "index_value": 90.2357
       },
       {
         "date": "2026-11-09",
-        "index_value": 90.5876
+        "index_value": 90.5873
       },
       {
         "date": "2026-11-10",
-        "index_value": 90.8938
+        "index_value": 90.8935
       },
       {
         "date": "2026-11-11",
-        "index_value": 91.4649
+        "index_value": 91.4647
       },
       {
         "date": "2026-11-12",
-        "index_value": 90.9112
+        "index_value": 90.9109
       },
       {
         "date": "2026-11-13",
-        "index_value": 91.4318
+        "index_value": 91.4315
       },
       {
         "date": "2026-11-16",
-        "index_value": 91.0573
+        "index_value": 91.0571
       },
       {
         "date": "2026-11-17",
-        "index_value": 90.7178
+        "index_value": 90.7175
       },
       {
         "date": "2026-11-18",
-        "index_value": 90.5198
+        "index_value": 90.5195
       },
       {
         "date": "2026-11-19",
-        "index_value": 91.3939
+        "index_value": 91.3936
       },
       {
         "date": "2026-11-20",
-        "index_value": 90.5013
+        "index_value": 90.5011
       },
       {
         "date": "2026-11-23",
-        "index_value": 87.8212
+        "index_value": 87.8209
       },
       {
         "date": "2026-11-24",
-        "index_value": 90.3225
+        "index_value": 90.3222
       },
       {
         "date": "2026-11-25",
-        "index_value": 91.6838
+        "index_value": 91.6836
       },
       {
         "date": "2026-11-26",
-        "index_value": 91.2458
+        "index_value": 91.2456
       },
       {
         "date": "2026-11-27",
-        "index_value": 92.2894
+        "index_value": 92.2891
       },
       {
         "date": "2026-11-30",
-        "index_value": 93.757
+        "index_value": 93.7568
       },
       {
         "date": "2026-12-01",
-        "index_value": 94.1264
+        "index_value": 94.1263
       }
     ],
     "comparison_basis": "same_window",
@@ -1533,8 +1545,8 @@
     },
     "live_window_return_pct": 0.3144,
     "backtest_window_return_pct": -1.798,
-    "live_month_to_date_return_pct": -0.0838,
-    "backtest_full_window_return_pct": -5.8736
+    "live_month_to_date_return_pct": -0.0179,
+    "backtest_full_window_return_pct": -5.8737
   },
   "holding_period_distribution": {
     "by_symbol": [
@@ -1559,133 +1571,128 @@
     "mean_days": 5.67
   },
   "market_context": {
-    "as_of": "2026-12-01",
-    "next_trading_day": "2026-12-02",
+    "as_of": "2026-12-02",
+    "next_trading_day": "2026-12-03",
     "recommendation": "trade_normal",
     "macro_sentiment": "neutral",
     "key_themes": [
-      "[2026-12-01 시황] 외인 4일 연속 순매수, 3거래일 4.9조원 매수로 단기 매수 모멘텀 강함",
-      "[2026-12-01 시황] 보유 종목 중 008930·068270 외인/기관 연속매수 신호 유지",
-      "[2026-12-01 시황] 베어 레짐·고변동성 환경에서 경제심리 1년 7개월 최저 수준",
-      "[2026-12-01 시황] 미국 기술주 강세 동반, 12월 연준 금리 인상 예고(확정 아님)"
+      "[2026-12-02 시황] 개미 4일간 7조원 매도 vs 외인·기관 매수 대비, 소매 투자자 이탈 신호",
+      "[2026-12-02 시황] 미국 국채금리 5% 돌파·연준 추가 긴축 전망, 글로벌 금리 상승 압력 지속",
+      "[2026-12-02 시황] 보유 종목 145020 외인 순매도 시작(-10.6K주), 약한 약세 신호"
     ],
     "key_themes_en": [
-      "[2026-12-01 report] Foreign investors' 4-day consecutive net buying with ~4.9 trillion won inflow over 3 sessions shows strong short-term momentum",
-      "[2026-12-01 report] Holdings 008930 and 068270 maintain foreign/institutional consecutive buying signals",
-      "[2026-12-01 report] Bear regime and high volatility persist; economic sentiment at 1.5-year low",
-      "[2026-12-01 report] US tech strength spillover; Fed rate hike in December signaled but not confirmed"
+      "[2026-12-02 report] Retail investors' 7 trillion won selling over 4 days vs foreign/institutional buying; retail investor outflow signal",
+      "[2026-12-02 report] US Treasury yield breaks 5%, Fed additional tightening expected; global rate hike pressure continues",
+      "[2026-12-02 report] Holding 145020 shows foreign investor net selling start (-10.6K shares); weak bearish signal"
     ],
     "per_symbol_notes": {
-      "008930": "[2026-12-01 시황] 외인 5일 순매수 +181,420주, 연속매수 4일 지속 → 매수 신호 강함",
-      "068270": "[2026-12-01 시황] 외인 순매수 +215,026주, 기관 강매수 +235,753주, 연속매수 2일 → 기관·외인 동시 매수",
-      "145020": "[2026-12-01 시황] 외인 순매도 -10,825주 신호 약함, 기관 매수 +21,197주로 부분 상쇄"
+      "008930": "[2026-12-02 시황] 외인 5일 연속 매수(+253.4K주), 기관도 +41.9K주 매수 중; 강한 수급 우위 지속",
+      "145020": "[2026-12-02 시황] 외인 5일 순매도 시작(-10.6K주)이지만 연속매수 2일 유지; 약한 약세 신호 주의"
     },
     "per_symbol_notes_en": {
-      "008930": "[2026-12-01 report] Foreign net buying +181,420 shares over 5 days, 4-day consecutive buying streak → strong buy signal",
-      "068270": "[2026-12-01 report] Foreign net buying +215,026 shares, institutional strong buying +235,753 shares, 2-day consecutive buying → dual institutional-foreign support",
-      "145020": "[2026-12-01 report] Foreign net selling -10,825 shares signals weakness, partially offset by institutional buying +21,197 shares"
+      "008930": "[2026-12-02 report] Foreign investors' 5-day consecutive buying (+253.4K shares), institutions also buying +41.9K shares; strong supply advantage continues",
+      "145020": "[2026-12-02 report] Foreign investor net selling starts (-10.6K shares) but 2-day consecutive buying maintained; weak bearish signal warrants caution"
     },
-    "rationale_kr": "[2026-12-02 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.07% (12:31 KST) · KOSDAQ +0.63% (12:31 KST)\nS&P 500 +0.81% (2026-12-01 미국 정규장 종가, KIS) · Nasdaq Composite +1.31% (2026-12-01 미국 정규장 종가, KIS) · DJIA +0.22% (2026-12-01 미국 정규장 종가, KIS)\n[2026-12-01 시황] 직전 거래일 종가 대비 — KOSPI +1.21% (2026-12-01T15:30:00+09:00 분봉, KIS) · KOSDAQ -0.66% (2026-12-01T15:30:00+09:00 분봉, KIS) · S&P 500 +0.65% (2026-11-30 미국 정규장 종가, KIS) · Nasdaq Composite +1.45% (2026-11-30 미국 정규장 종가, KIS) · DJIA +0.10% (2026-11-30 미국 정규장 종가, KIS)\n미국 12월 금리 인상은 예고 단계(확정 아님)이므로 현재 매매 결정의 1차 근거로 삼지 않는다.",
-    "rationale_en": "[2026-12-02 KIS minute bars vs previous close] KOSPI +1.07% (12:31 KST) · KOSDAQ +0.63% (12:31 KST)\nS&P 500 +0.81% (2026-12-01 US session close, KIS) · Nasdaq Composite +1.31% (2026-12-01 US session close, KIS) · DJIA +0.22% (2026-12-01 US session close, KIS)\n[2026-12-01 report] Versus previous close — KOSPI +1.21% (2026-12-01T15:30:00+09:00 minute bar, KIS) · KOSDAQ -0.66% (2026-12-01T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.65% (2026-11-30 US session close, KIS) · Nasdaq Composite +1.45% (2026-11-30 US session close, KIS) · DJIA +0.10% (2026-11-30 US session close, KIS)\nThe Fed's December rate hike remains signaled but not confirmed, so it does not serve as primary trading trigger.",
-    "input_tokens": 74171,
-    "output_tokens": 5294,
-    "iterations": 4,
-    "generated_at": "2026-12-01T16:33:38",
+    "rationale_kr": "[2026-12-02 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.22% (15:30 KST) · KOSDAQ +0.07% (15:30 KST)\nS&P 500 +0.81% (2026-12-01 미국 정규장 종가, KIS) · Nasdaq Composite +1.31% (2026-12-01 미국 정규장 종가, KIS) · DJIA +0.22% (2026-12-01 미국 정규장 종가, KIS)\n[2026-12-02 시황] 직전 거래일 종가 대비 — KOSPI +1.22% (2026-12-02T15:30:00+09:00 분봉, KIS) · KOSDAQ +0.07% (2026-12-02T15:30:00+09:00 분봉, KIS) · S&P 500 +0.81% (2026-12-01 미국 정규장 종가, KIS) · Nasdaq Composite +1.31% (2026-12-01 미국 정규장 종가, KIS) · DJIA +0.22% (2026-12-01 미국 정규장 종가, KIS)\n기술적 지표가 우위를 보인다. 보유 종목 008930, 068270의 외인 수급도 견고하다. 개미 매도 7조원, 미국 금리 상승 등 보조 신호는 신중함을 요구하지만, 기술적 지표를 우선하므로 정상 매매 진행을 권고한다. 145020의 외인 순매도 시작은 주의 필요.",
+    "rationale_en": "[2026-12-02 KIS minute bars vs previous close] KOSPI +1.22% (15:30 KST) · KOSDAQ +0.07% (15:30 KST)\nS&P 500 +0.81% (2026-12-01 US session close, KIS) · Nasdaq Composite +1.31% (2026-12-01 US session close, KIS) · DJIA +0.22% (2026-12-01 US session close, KIS)\n[2026-12-02 report] Versus previous close — KOSPI +1.22% (2026-12-02T15:30:00+09:00 minute bar, KIS) · KOSDAQ +0.07% (2026-12-02T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.81% (2026-12-01 US session close, KIS) · Nasdaq Composite +1.31% (2026-12-01 US session close, KIS) · DJIA +0.22% (2026-12-01 US session close, KIS)\nTechnical indicators show strength. Holdings 008930 and 068270 show solid foreign investor supply. Retail selling of 7 trillion won and US rate hikes warrant caution, but prioritizing technical indicators, normal trading is recommended. Foreign investor net selling in 145020 warrants attention.",
+    "input_tokens": 28332,
+    "output_tokens": 4460,
+    "iterations": 2,
+    "generated_at": "2026-12-02T16:32:33",
     "status": "ok",
     "tools_summary": {
-      "count": 9,
+      "count": 4,
       "names": [
-        "fetch_article_body",
         "read_market_indicators",
         "search_news"
       ]
     },
     "news_sources": [
       {
-        "title": "[12월 1주차] 금리(IR) 전망 - KB Think",
+        "title": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파 - 포커스온경제",
+        "source": "포커스온경제",
+        "published": "2026-12-02T15:52:29+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISzZra1FvbEZMbmI0a1RQNlZrZXFRR1h0MFpWSU5UZGdFUzRjUHp3VW5zMlNHazZlOU13cVRmVmhoc2UwbVNCcDdKSGVrdVFLQzhpUkFRZGxnWW5mcVdJ?oc=5"
+      },
+      {
+        "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합) - 연합뉴스",
+        "source": "연합뉴스",
+        "published": "2026-12-02T09:28:53+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdWkxdnUwM1ZIV2Rfbl9xWmk0ZEVSWVZiNDluQU5XRDNIeTR0LXlYZVNVZnEwekEyZlRveW9FR1BuZkhLQjVFRU1maTVpUVVBVDMtRmV2MjM3QXfSAWBBVV95cUxPN2J1dUMwdjgyWERjRzRNNTlHNVNxZVR3anhsNmJxLUt4TEY3NkRRazljRk9Td0pjSjI2d01ESVpRdl9vVExOcUhWaDZzX0hsTXAwUzZDQ3B3eDhYWUphUFE?oc=5"
+      },
+      {
+        "title": "상승 흐름 이어간 코스피, 코스닥은↓ - KB Think",
         "source": "KB Think",
-        "published": "2026-12-01T14:00:18+09:00",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qal9mVUJpajVFd3VzVGZCTGxjcGZJQzRsN3dfUXhGQXg2dUdPRE91WGVwN0hZVmFNU1NTSDk2ZHVwbGdwQUgzSmRzNkZWVGtHRWRfM1plY2s0SUpYcGVoVWYxY3U2WE5zRVBmeQ?oc=5"
+        "published": "2026-12-01T16:04:29+09:00",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WMDNqZDMtdFJGYS0taFRCeHczMEZuN1dwVzJrWVl2NElfbXpXUHVVbll3MWY4dlVubDNfX2czT3hCN2xlM3ZiWFlEMXZvQUxfbXZPUGpyTFI0cmkzMVVMTC1lSl9FRXBVM0xIRQ?oc=5"
       },
       {
-        "title": "코스피 겨우 5천선 회복했는데..\"韓 장기간 '고금리' 시대 도래한다\" - YTN",
-        "source": "YTN",
-        "published": "2026-12-01T11:13:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tY2RkUFNaMkUwSlVBOUtScnp4a2hDUE9vRlJpejJ3TF9rZGp3azdENEN3Ykpma3hXLTZqQl9tWUFmVEg1S0h5SUdkNmNxTWpKYjFza3MtVHVlMFNJR1Z4Q0JXaGMyazBVQVlfQzFUMkg2eThTMEE?oc=5"
+        "title": "동반 상승하며 장 개장한 코스피-코스닥 - 뉴스핌",
+        "source": "뉴스핌",
+        "published": "2026-12-02T09:29:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xbHpRSTEwekd1eEphb0hKMEFhLWwycVhZcWVzcXNYenpFLWRVLWIyVWhDWjRRSUExUUprWEROcDJFNjYxUThQdnFsQXJuZjhzVjNySFl2b2FEZlBR?oc=5"
       },
       {
-        "title": "미 기업 실적·고금리 매력에…기관 해외증권 잔액 사상 최대 - 뉴스웍스",
-        "source": "뉴스웍스",
-        "published": "2026-12-01T13:17:22+09:00",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xOUsweFhvQlNZSUJPNUhnQ3BMUDAwV3Jpcmk5U3hmUWljVnc4SzdFVzlBX3RXREhsaHhXOUhDVDM2cGdkaFNpWm11M3lrWGxXQzFORjhsV2czdXlVbmdMSm9CY2FFVDNpSnlCOFRLd9IBc0FVX3lxTE4wMHJsX3JuQUhJbV9mZ2FIVWRxZFBJejZETmNiRTdnT1VfajVCWGNyYUk0RWJONkIyMGpWMnozVWpmYVhSeXJGMmoydDVRN0w5eTBDQ2FOMzlONmJJQWc4QTVfMVhrWU1YS1pGVW9QenVWNjg?oc=5"
+        "title": "코스피, 1.22% 올라 5,348.86 마감…코스닥도 상승 - 연합뉴스TV",
+        "source": "연합뉴스TV",
+        "published": "2026-12-02T15:38:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sRjdkUkFtd0FTamhWSWpNem9NT2xpNTI2Y1locXFsbm5PZjVhaGRUUGlrZ1RyNk40amd3TWtXV2lPdmRGQkc1RWh6djBJanpLUHFDZmJ5S3F0Z2w0RUQ1Mmk5c2pFRzA?oc=5"
       },
       {
-        "title": "한은 기준금리 3.25%…미국 11월 고용, 12월 연준 결정에 어떤 변수 될까 - 내외뉴스통신",
-        "source": "내외뉴스통신",
-        "published": "2026-12-01T11:17:40+09:00",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRVFWNzB4TF9fOVJqM2lob0RvbnZtbHFuX2dfa0ZmT3BtRkhBSWZjLVdxVGZqMlh5bzVlSTBaenY1RWRCSXptTkQ5UENxN3dZdmxia3F5bFFTcFFWbGlNeGVNaXh0X3UzWUJySNIBcEFVX3lxTE9xOGk1NGdqMWVzR3Y2VlB3OEg2U09RMkF2RDV4QzgxMTVSSDVKSEFBTVRZcm5rR2pHTXg0RTR0N1dzOS1mcmgtZm1XQlFDZ3B2ZmlUaHRyRWRRdW5BNWZHdVBCTGFadUEyb0lBdVc1dnU?oc=5"
+        "title": "코스피 매도세 끝? 모간스탠리 2027 전망 - BeInCrypto",
+        "source": "BeInCrypto",
+        "published": "2026-12-01T22:56:04+09:00",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9POWpacTVqbUNORlpvdFE0ZUpTSFI1aHNpMXFWSkJYc3VhWGlJSlBya2FTa3h6OHFKZU9YcEtHZzZNY25yclBCNzV3RUs2dC1nSVpVX2Z2UG42S29iNXFKMDJOcUw2U0xOMnZBVm5SX3NWZw?oc=5"
       },
       {
-        "title": "한국은행의 강한 성장 전망, 원화에도 강세 영향 - KB Think",
-        "source": "KB Think",
-        "published": "2026-12-01T10:54:38+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VRUNMU0Q5eWQ1TzY2bGRZN2NGWXptLW9DQW9xSWVyd3Z2V0RLajFfV3RzWjdwOWlORlBGLWI3NmptdURzODZSRUxWa2IzSnJqZUdSdEF6N1BFRzRaaDhoOS1B?oc=5"
+        "title": "모건스탠리(MS), 코스피 목표치 9,000→7,000 하향...비중 확대는 '유지' - 코인리더스",
+        "source": "코인리더스",
+        "published": "2026-12-02T08:10:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zMXgxaVdfTVkyREhZRzJEQ0ZYM0NiUFAzLXRJelM5MkpsNlRhUk5KS29oNjBaT2FFUThCeEFtWHloU29fYkRmVFdR?oc=5"
       },
       {
-        "title": "금리 또 오르고 연말 차환 다가오고···카드업계 깊어지는 ‘조달 딜레마’ - 시사저널e",
-        "source": "시사저널e",
-        "published": "2026-11-30T16:47:40+09:00",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3TGtSQTZ4QkhVQTlKVGFPajZwRlJIMFFoSWFBUi1mTjV0UEsyemdXN2xsNVRmWmdnQ2ZYRUFUNGV4SV85M18wN01sVTVLT2FqZTdxVFlQMGN3RHliU1F4VkpWWVJGQ0wzbWVlQ1hYTjczYXQ5NGfSAXZBVV95cUxQd0xrUkE2eEJIVUE5SlRhT2o2cEZSSDBRaElhQVItZk41dFBLMnpnVzdsbDVUZlpnZ0NmWEVBVDRleElfOTNfMDdNbFU1S09hamU3cVRZUDBjd0R5YlNReFZKVllSRkNMM21lZUNYWE43M2F0OTRn?oc=5"
+        "title": "한화증권 \"코스피 바닥 지났다…12월 5,000∼6,500 전망\" - 연합뉴스",
+        "source": "연합뉴스",
+        "published": "2026-12-02T08:38:31+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2ZTg0R2VMcGJ6UmxXcDY3MGdHY2RpRWVVVlNQOE5BV1Z1ZmpBejIzWmR4bHowQUE3Q2lYUmFlTW9kZFgtLWN0M2M4LV96b25MWml5YzNKWDhXWnE4blFJbtIBYEFVX3lxTFA2ZTg0R2VMcGJ6UmxXcDY3MGdHY2RpRWVVVlNQOE5BV1Z1ZmpBejIzWmR4bHowQUE3Q2lYUmFlTW9kZFgtLWN0M2M4LV96b25MWml5YzNKWDhXWnE4blFJbg?oc=5"
       },
       {
-        "title": "경제심리 1년 7개월 만 최저…주가 급등락·한은 금리 인상에 ‘꽁꽁’ - 서울경제TV",
-        "source": "서울경제TV",
-        "published": "2026-12-01T09:07:31+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Wl9ia0o2aHhfbHN4LUlXQmlqZUhVT3RVTDd3WkE0NW1XUnFZMDdLVGxBQmVZUHV4WUdHbzNKXzVPTTZxMjF5bmZFOGl3UUVSeGlZV082c1BSRFRoQXRGdURJR2Y?oc=5"
+        "title": "[개장시황] 美 기술주 강세에 코스피·코스닥 상승 출발 - 뉴스핌",
+        "source": "뉴스핌",
+        "published": "2026-12-01T09:36:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sMk9xXy1sSWZ4dTZJWjdGMVNTcEVfb1d6NlEzNTVzdnRxeklvME1uaWtpSDlSSG8zbjFJVTM2S09ha2phbFo3Nl9mSHFRb1BpdXpqZ0tleHhJV2J5?oc=5"
       },
       {
-        "title": "[채권-주간] 매파적 금통위 후 적정금리 찾기…커브 플랫 전망 - 연합인포맥스",
-        "source": "연합인포맥스",
-        "published": "2026-11-29T13:00:02+09:00",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vR2lIeDJBZVkzcmdVNng3UFlyWDd5eUExczdEMHJYNm9EcW5rcndVcENOMHZNSXpjcGFZSGh6eDhLNURsMERrdHJmSUEzUjdoNWE0REM0dEU2SkcxMjVIekRKWHlqRl9SMHNHNHlNQlU?oc=5"
-      },
-      {
-        "title": "“AI 거품 터지면 한국이 직격탄”…블룸버그, 한은 금리 인상에 던진 섬뜩한 경고 - 데일리25",
-        "source": "데일리25",
-        "published": "2026-12-01T12:15:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zdGNlX2t6WUVCdVkyYTMzZm1MMERQRk1tbmYzNV92UnpxNXQ3dXdDR1V1bTViWm5tUjc2YnVQUlhxa0FiRUdHZEQ4aElVSWRSeGM0aGp3T1FOaFNJb1Myd0NIYnJMRFRjTkxDTg?oc=5"
-      },
-      {
-        "title": "물가 둔화에도 부담 여전…힘 받는 11월 금리인상론 - 쿠키뉴스",
-        "source": "쿠키뉴스",
-        "published": "2026-11-30T20:31:01+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jUHNWTEpXdVFXLWZJdVNsMWZJUUVPMW5IU01adkR5QTIyTFV5ekpxb1kzR0xkcXFCcEp3QVRha1NFSTJQR0lrSTVoRzNaUFZnRE5uRUMxTG1ndnBHQ0p2UDZ6QQ?oc=5"
+        "title": "삼성증권 \"내년 국내 증시, 잃어버린 멀티플의 정상화 핵심\" - 연합뉴스",
+        "source": "연합뉴스",
+        "published": "2026-12-02T08:50:54+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdXd6MFJ2Yi02WXloT3hPTUpwcFpkTEFuVTJON214aVRlcGYyQ1diMjV0Z1dWUGhLMHpEcnFhRTNBUERzTGdlRW45TV9icXFCaFp2NDU5Z3FKQWZYSG9yatIBYEFVX3lxTE1JdXd6MFJ2Yi02WXloT3hPTUpwcFpkTEFuVTJON214aVRlcGYyQ1diMjV0Z1dWUGhLMHpEcnFhRTNBUERzTGdlRW45TV9icXFCaFp2NDU5Z3FKQWZYSG9yag?oc=5"
       }
     ],
-    "news_sources_total": 38,
+    "news_sources_total": 30,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-02T12:31:49",
+  "generated_at": "2026-12-02T16:41:50",
   "canary": {
     "as_of": "2026-12-02",
-    "generated_at": "2026-12-02T12:05:00",
+    "generated_at": "2026-12-02T16:36:39",
     "first_trading_day": "2026-09-14",
     "live_since": "2026-09-04",
     "summary": {
       "latest_holdings_count": 1,
-      "today_return_pct": 0.1208,
+      "today_return_pct": 0.069,
       "today_realized_pl_pct": 0.0,
-      "month_return_pct": 0.007,
+      "month_return_pct": -0.0448,
       "month_realized_pl_pct": null,
       "realized_pl_30d_pct": -0.6356,
-      "cycles_30d": 64,
-      "cycles_held_30d": 64,
+      "cycles_30d": 66,
+      "cycles_held_30d": 66,
       "orders_sent_30d": 0,
       "fills_30d": 1,
       "avg_slippage_bps_30d": 0.0,
       "strategy_version": 0,
-      "month_cash_flow_adjusted_return_pct": 0.007,
-      "today_cash_flow_adjusted_return_pct": 0.1208
+      "month_cash_flow_adjusted_return_pct": -0.0448,
+      "today_cash_flow_adjusted_return_pct": 0.069
     },
     "portfolio_index": [
       {
@@ -1955,7 +1962,7 @@
       },
       {
         "date": "2026-12-02",
-        "index_value": 97.2194,
+        "index_value": 97.1691,
         "holdings_count": null
       }
     ],
@@ -2386,7 +2393,7 @@
       },
       {
         "date": "2026-12-02",
-        "return_pct": 0.1208,
+        "return_pct": 0.069,
         "realized_pl_pct": 0.0,
         "external_cash_flow": false,
         "return_method": "cash_flow_adjusted_daily_return",
@@ -2420,7 +2427,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 0.007,
+        "return_pct": -0.0448,
         "realized_pl_pct": null,
         "trading_days": 2,
         "external_cash_flow": false,
@@ -2431,7 +2438,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": 0.6421
+        "return_pct": 0.7005
       }
     ],
     "per_symbol_returns": [
@@ -2439,8 +2446,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": 0.6421,
-        "total_return_pct": 0.6421,
+        "current_return_pct": 0.7005,
+        "total_return_pct": 0.7005,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
@@ -2503,14 +2510,14 @@
     },
     "decision_stats_30d": {
       "window_days": 30,
-      "cycles": 67,
+      "cycles": 69,
       "trade_reviews": 0,
       "approved": 0,
       "rejected": 0,
       "modified": 0,
       "drift_holds": 0,
       "volatility_skips": 0,
-      "backtest_gate_failed": 67,
+      "backtest_gate_failed": 69,
       "stop_loss_triggered": 0
     },
     "account": "canary",
