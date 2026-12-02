@@ -1,0 +1,2519 @@
+{
+  "schema_version": 7,
+  "as_of": "2026-12-02",
+  "window_days": 90,
+  "trading_mode": "paper",
+  "first_trading_day": "2026-10-19",
+  "live_since": null,
+  "summary": {
+    "latest_holdings_count": 3,
+    "today_return_pct": -0.1375,
+    "today_realized_pl_pct": 0.0,
+    "month_return_pct": -0.0838,
+    "month_realized_pl_pct": null,
+    "realized_pl_30d_pct": null,
+    "cycles_30d": 64,
+    "cycles_held_30d": 2,
+    "orders_sent_30d": 12,
+    "fills_30d": 12,
+    "avg_slippage_bps_30d": 12.108494653078566,
+    "strategy_version": 1,
+    "month_cash_flow_adjusted_return_pct": -0.0838,
+    "today_cash_flow_adjusted_return_pct": -0.1375
+  },
+  "strategy": {
+    "version": 1,
+    "params": {
+      "lookback_days": 20,
+      "top_n": 5,
+      "min_momentum_score": 0.1,
+      "max_momentum_score": 0.0,
+      "fa_weight": 0.0,
+      "w_flow": 0.0,
+      "vol_normalize": 0.0,
+      "bear_accumulate_factor": 0.0
+    },
+    "rationale": "2026-10-16 별도 모의계정 시작: default 전략 v8의 현재 파라미터만 계승. 과거 성과·검증·승인 이력은 계승하지 않음.",
+    "updated_at": "2026-09-03T23:10:54"
+  },
+  "portfolio_index": [
+    {
+      "date": "2026-10-19",
+      "index_value": 100.0,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-20",
+      "index_value": 99.703,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-21",
+      "index_value": 99.8816,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-22",
+      "index_value": 99.7531,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-23",
+      "index_value": 99.732,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-26",
+      "index_value": 99.6788,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-27",
+      "index_value": 99.6544,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-28",
+      "index_value": 99.6634,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-29",
+      "index_value": 99.6881,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-10-30",
+      "index_value": 99.725,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-02",
+      "index_value": 99.6681,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-03",
+      "index_value": 99.745,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-04",
+      "index_value": 99.73,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-05",
+      "index_value": 99.753,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-06",
+      "index_value": 99.7051,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-09",
+      "index_value": 99.6652,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-10",
+      "index_value": 99.6412,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-11",
+      "index_value": 99.679,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-12",
+      "index_value": 99.6939,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-13",
+      "index_value": 99.7887,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-16",
+      "index_value": 99.8487,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-17",
+      "index_value": 99.8783,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-18",
+      "index_value": 99.8384,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-19",
+      "index_value": 100.1159,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-20",
+      "index_value": 100.0783,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-23",
+      "index_value": 99.8684,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-24",
+      "index_value": 99.9983,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-25",
+      "index_value": 100.1282,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-26",
+      "index_value": 100.1382,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-27",
+      "index_value": 100.2382,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-11-30",
+      "index_value": 100.2604,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-12-01",
+      "index_value": 100.3144,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-12-02",
+      "index_value": 100.1764,
+      "holdings_count": null
+    }
+  ],
+  "daily_profit_loss": [
+    {
+      "date": "2026-10-19",
+      "return_pct": null,
+      "realized_pl_pct": null,
+      "external_cash_flow": false,
+      "return_method": "baseline",
+      "return_note": "first_snapshot_no_return"
+    },
+    {
+      "date": "2026-10-20",
+      "return_pct": -0.297,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-21",
+      "return_pct": 0.1791,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-22",
+      "return_pct": -0.1286,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-23",
+      "return_pct": -0.0212,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-26",
+      "return_pct": -0.0533,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-27",
+      "return_pct": -0.0245,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-28",
+      "return_pct": 0.009,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-29",
+      "return_pct": 0.0248,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-10-30",
+      "return_pct": 0.037,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-02",
+      "return_pct": -0.057,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-03",
+      "return_pct": 0.0771,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-04",
+      "return_pct": -0.015,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-05",
+      "return_pct": 0.0231,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-06",
+      "return_pct": -0.0481,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-09",
+      "return_pct": -0.04,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-10",
+      "return_pct": -0.0241,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-11",
+      "return_pct": 0.038,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-12",
+      "return_pct": 0.0149,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-13",
+      "return_pct": 0.0951,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-16",
+      "return_pct": 0.0601,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-17",
+      "return_pct": 0.0297,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-18",
+      "return_pct": -0.04,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-19",
+      "return_pct": 0.278,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-20",
+      "return_pct": -0.0376,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-23",
+      "return_pct": -0.2097,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-24",
+      "return_pct": 0.1301,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-25",
+      "return_pct": 0.1299,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-26",
+      "return_pct": 0.01,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-27",
+      "return_pct": 0.0998,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-11-30",
+      "return_pct": 0.0222,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-12-01",
+      "return_pct": 0.0538,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-12-02",
+      "return_pct": -0.1375,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    }
+  ],
+  "weekly_profit_loss": [
+    {
+      "week_start": "2026-10-19",
+      "week_end": "2026-10-25",
+      "trading_days": 5,
+      "return_pct": -0.268,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-10-26",
+      "week_end": "2026-11-01",
+      "trading_days": 5,
+      "return_pct": -0.007,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-11-02",
+      "week_end": "2026-11-08",
+      "trading_days": 5,
+      "return_pct": -0.02,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-11-09",
+      "week_end": "2026-11-15",
+      "trading_days": 5,
+      "return_pct": 0.0839,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-11-16",
+      "week_end": "2026-11-22",
+      "trading_days": 5,
+      "return_pct": 0.2902,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "trading_days": 5,
+      "return_pct": 0.1598,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    },
+    {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "trading_days": 3,
+      "return_pct": -0.0616,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
+    }
+  ],
+  "monthly_profit_loss": [
+    {
+      "month": "2026-10",
+      "return_pct": -0.275,
+      "realized_pl_pct": null,
+      "trading_days": 10,
+      "external_cash_flow": false,
+      "excluded_days": 0
+    },
+    {
+      "month": "2026-11",
+      "return_pct": 0.5369,
+      "realized_pl_pct": null,
+      "trading_days": 21,
+      "external_cash_flow": false,
+      "excluded_days": 0
+    },
+    {
+      "month": "2026-12",
+      "return_pct": -0.0838,
+      "realized_pl_pct": null,
+      "trading_days": 2,
+      "external_cash_flow": false,
+      "excluded_days": 0
+    }
+  ],
+  "return_interpretation": {
+    "primary_return_field": "return_pct",
+    "external_cash_flow_event_type": "external_cash_flow",
+    "external_cash_flow_events_recorded": 0,
+    "unrecorded_cash_flow_risk": true,
+    "policy": "Public snapshot exposes only percentage returns. KRW amounts and share quantities are stripped at the publish boundary. Recorded external cash flows are subtracted from net account change; deposits are included in the daily return denominator to avoid overstating gains."
+  },
+  "current_holdings": [
+    {
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "return_pct": -1.1364
+    },
+    {
+      "symbol": "068270",
+      "name": "셀트리온",
+      "return_pct": 3.0303
+    },
+    {
+      "symbol": "145020",
+      "name": "휴젤",
+      "return_pct": 0.1224
+    }
+  ],
+  "per_symbol_returns": [
+    {
+      "symbol": "012750",
+      "name": "에스원",
+      "realized_return_pct": 6.9489,
+      "current_return_pct": null,
+      "total_return_pct": 6.9489,
+      "still_held": false,
+      "buy_count": 7,
+      "sell_count": 2
+    },
+    {
+      "symbol": "068270",
+      "name": "셀트리온",
+      "realized_return_pct": null,
+      "current_return_pct": 3.0303,
+      "total_return_pct": 3.0303,
+      "still_held": true,
+      "buy_count": 2,
+      "sell_count": 0
+    },
+    {
+      "symbol": "145020",
+      "name": "휴젤",
+      "realized_return_pct": null,
+      "current_return_pct": 0.1224,
+      "total_return_pct": 0.1224,
+      "still_held": true,
+      "buy_count": 1,
+      "sell_count": 0
+    },
+    {
+      "symbol": "031980",
+      "name": "피에스케이홀딩스",
+      "realized_return_pct": -0.2662,
+      "current_return_pct": null,
+      "total_return_pct": -0.2662,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "033780",
+      "name": "KT&G",
+      "realized_return_pct": -0.7949,
+      "current_return_pct": null,
+      "total_return_pct": -0.7949,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "131290",
+      "name": "티에스이",
+      "realized_return_pct": -1.6393,
+      "current_return_pct": null,
+      "total_return_pct": -1.6393,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "realized_return_pct": null,
+      "current_return_pct": -1.1364,
+      "total_return_pct": -2.2801,
+      "still_held": true,
+      "buy_count": 1,
+      "sell_count": 0
+    },
+    {
+      "symbol": "000250",
+      "name": "삼천당제약",
+      "realized_return_pct": -2.6108,
+      "current_return_pct": null,
+      "total_return_pct": -2.6108,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "223250",
+      "name": "드림씨아이에스",
+      "realized_return_pct": -3.2593,
+      "current_return_pct": null,
+      "total_return_pct": -3.2593,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "251970",
+      "name": "펌텍코리아",
+      "realized_return_pct": -7.418,
+      "current_return_pct": null,
+      "total_return_pct": -7.418,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "383220",
+      "name": "F&F",
+      "realized_return_pct": -8.8276,
+      "current_return_pct": null,
+      "total_return_pct": -8.8276,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    },
+    {
+      "symbol": "096530",
+      "name": "씨젠",
+      "realized_return_pct": -9.6946,
+      "current_return_pct": null,
+      "total_return_pct": -9.6946,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 1
+    }
+  ],
+  "recent_trades": [
+    {
+      "ts": "2026-12-01T15:45:00",
+      "order_no": "0000016135",
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "side": "buy",
+      "average_filled_price": 61400,
+      "current_price": 60900,
+      "order_date": "20261201",
+      "order_time": "100240",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-30T15:45:00",
+      "order_no": "0000012747",
+      "symbol": "145020",
+      "name": "휴젤",
+      "side": "buy",
+      "average_filled_price": 204250,
+      "current_price": 204500,
+      "order_date": "20261130",
+      "order_time": "095223",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-20T15:45:00",
+      "order_no": "0000009011",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "sell",
+      "average_filled_price": 106400,
+      "current_price": null,
+      "order_date": "20261120",
+      "order_time": "093220",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-19T15:45:00",
+      "order_no": "0000027084",
+      "symbol": "068270",
+      "name": "셀트리온",
+      "side": "buy",
+      "average_filled_price": 215000,
+      "current_price": 221000,
+      "order_date": "20261119",
+      "order_time": "143435",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-17T15:45:00",
+      "order_no": "0000010272",
+      "symbol": "068270",
+      "name": "셀트리온",
+      "side": "buy",
+      "average_filled_price": 214000,
+      "current_price": 221000,
+      "order_date": "20261117",
+      "order_time": "092935",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-13T15:45:00",
+      "order_no": "0000010543",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 100000,
+      "current_price": null,
+      "order_date": "20261113",
+      "order_time": "093713",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-12T15:45:00",
+      "order_no": "0000013392",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 99000,
+      "current_price": null,
+      "order_date": "20261112",
+      "order_time": "094220",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-11T15:45:00",
+      "order_no": "0000011884",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 98500,
+      "current_price": null,
+      "order_date": "20261111",
+      "order_time": "095851",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-09T15:45:00",
+      "order_no": "0000012624",
+      "symbol": "033780",
+      "name": "KT&G",
+      "side": "sell",
+      "average_filled_price": 187200,
+      "current_price": null,
+      "order_date": "20261109",
+      "order_time": "093928",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-03T15:45:00",
+      "order_no": "0000012262",
+      "symbol": "223250",
+      "name": "드림씨아이에스",
+      "side": "sell",
+      "average_filled_price": 3918,
+      "current_price": null,
+      "order_date": "20261103",
+      "order_time": "093515",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-03T15:45:00",
+      "order_no": "0000027093",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 98200,
+      "current_price": null,
+      "order_date": "20261103",
+      "order_time": "123408",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-11-02T15:45:00",
+      "order_no": "0000011509",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 97200,
+      "current_price": null,
+      "order_date": "20261102",
+      "order_time": "093341",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-30T15:45:00",
+      "order_no": "0000011656",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 97000,
+      "current_price": null,
+      "order_date": "20261030",
+      "order_time": "093626",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-30T15:45:00",
+      "order_no": "0000011641",
+      "symbol": "251970",
+      "name": "펌텍코리아",
+      "side": "sell",
+      "average_filled_price": 64900,
+      "current_price": null,
+      "order_date": "20261030",
+      "order_time": "093620",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-27T15:45:00",
+      "order_no": "0000011560",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "sell",
+      "average_filled_price": 94200,
+      "current_price": null,
+      "order_date": "20261027",
+      "order_time": "093417",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-26T15:45:00",
+      "order_no": "0000012441",
+      "symbol": "223250",
+      "name": "드림씨아이에스",
+      "side": "buy",
+      "average_filled_price": 4050,
+      "current_price": null,
+      "order_date": "20261026",
+      "order_time": "093913",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-26T15:45:00",
+      "order_no": "0000012429",
+      "symbol": "012750",
+      "name": "에스원",
+      "side": "buy",
+      "average_filled_price": 95100,
+      "current_price": null,
+      "order_date": "20261026",
+      "order_time": "093907",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-26T15:45:00",
+      "order_no": "0000012420",
+      "symbol": "033780",
+      "name": "KT&G",
+      "side": "buy",
+      "average_filled_price": 188700,
+      "current_price": null,
+      "order_date": "20261026",
+      "order_time": "093902",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-26T15:45:00",
+      "order_no": "0000012414",
+      "symbol": "000250",
+      "name": "삼천당제약",
+      "side": "sell",
+      "average_filled_price": 197700,
+      "current_price": null,
+      "order_date": "20261026",
+      "order_time": "093855",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-23T15:45:00",
+      "order_no": "0000012210",
+      "symbol": "096530",
+      "name": "씨젠",
+      "side": "sell",
+      "average_filled_price": 34000,
+      "current_price": null,
+      "order_date": "20261023",
+      "order_time": "093406",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-21T15:45:00",
+      "order_no": "0000012670",
+      "symbol": "383220",
+      "name": "F&F",
+      "side": "sell",
+      "average_filled_price": 66100,
+      "current_price": null,
+      "order_date": "20261021",
+      "order_time": "093446",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-21T15:45:00",
+      "order_no": "0000012656",
+      "symbol": "031980",
+      "name": "피에스케이홀딩스",
+      "side": "sell",
+      "average_filled_price": 187300,
+      "current_price": null,
+      "order_date": "20261021",
+      "order_time": "093442",
+      "cancelled": false
+    },
+    {
+      "ts": "2026-10-20T15:45:00",
+      "order_no": "0000012398",
+      "symbol": "131290",
+      "name": "티에스이",
+      "side": "sell",
+      "average_filled_price": 270000,
+      "current_price": null,
+      "order_date": "20261020",
+      "order_time": "093654",
+      "cancelled": false
+    }
+  ],
+  "llm_usage_30d": {
+    "input_tokens": 1653394,
+    "output_tokens": 83992,
+    "calls": 53,
+    "cost_usd_estimate": 2.0734,
+    "by_event": {
+      "trade_review": {
+        "calls": 29,
+        "input_tokens": 358735,
+        "output_tokens": 36710,
+        "cost_usd": 0.5423
+      },
+      "reflection": {
+        "calls": 23,
+        "input_tokens": 1282781,
+        "output_tokens": 46618,
+        "cost_usd": 1.5159
+      },
+      "strategy_update_rejected": {
+        "calls": 1,
+        "input_tokens": 11878,
+        "output_tokens": 664,
+        "cost_usd": 0.0152
+      }
+    }
+  },
+  "nav_integrity": {
+    "threshold_pct": 5.0,
+    "checked_points": 33,
+    "suspect_count": 0,
+    "status": "ok",
+    "suspects": [],
+    "excluded_return_days": [],
+    "cash_flow_realignments": []
+  },
+  "decision_stats_30d": {
+    "window_days": 30,
+    "cycles": 67,
+    "trade_reviews": 29,
+    "approved": 15,
+    "rejected": 27,
+    "modified": 2,
+    "drift_holds": 35,
+    "volatility_skips": 0,
+    "backtest_gate_failed": 65,
+    "stop_loss_triggered": 0
+  },
+  "backtest_comparison": {
+    "live_30d_return_pct": 0.3144,
+    "backtest_recent_return_pct": -1.798,
+    "backtest_recent_sharpe": -0.5548,
+    "gap_pct": 2.1124,
+    "last_backtest_at": "2026-12-02T09:52:08",
+    "backtest_window_days": 180,
+    "universe_source": "full-listed",
+    "universe_size": 298,
+    "note": "같은 기간 비교; 과거 결정일별 재무 구조 베토 미재현",
+    "backtest_index": [
+      {
+        "date": "2026-06-05",
+        "index_value": 100.0
+      },
+      {
+        "date": "2026-06-08",
+        "index_value": 100.7758
+      },
+      {
+        "date": "2026-06-09",
+        "index_value": 102.5703
+      },
+      {
+        "date": "2026-06-10",
+        "index_value": 100.6847
+      },
+      {
+        "date": "2026-06-11",
+        "index_value": 101.7258
+      },
+      {
+        "date": "2026-06-12",
+        "index_value": 102.4695
+      },
+      {
+        "date": "2026-06-15",
+        "index_value": 104.1087
+      },
+      {
+        "date": "2026-06-16",
+        "index_value": 105.7325
+      },
+      {
+        "date": "2026-06-17",
+        "index_value": 105.9463
+      },
+      {
+        "date": "2026-06-18",
+        "index_value": 106.1092
+      },
+      {
+        "date": "2026-06-19",
+        "index_value": 105.8894
+      },
+      {
+        "date": "2026-06-22",
+        "index_value": 106.3447
+      },
+      {
+        "date": "2026-06-23",
+        "index_value": 103.3914
+      },
+      {
+        "date": "2026-06-24",
+        "index_value": 103.3252
+      },
+      {
+        "date": "2026-06-25",
+        "index_value": 105.2313
+      },
+      {
+        "date": "2026-06-26",
+        "index_value": 104.1821
+      },
+      {
+        "date": "2026-06-29",
+        "index_value": 103.7258
+      },
+      {
+        "date": "2026-06-30",
+        "index_value": 104.9916
+      },
+      {
+        "date": "2026-07-01",
+        "index_value": 105.174
+      },
+      {
+        "date": "2026-07-02",
+        "index_value": 102.2718
+      },
+      {
+        "date": "2026-07-03",
+        "index_value": 102.3274
+      },
+      {
+        "date": "2026-07-06",
+        "index_value": 101.8738
+      },
+      {
+        "date": "2026-07-07",
+        "index_value": 102.7238
+      },
+      {
+        "date": "2026-07-08",
+        "index_value": 102.081
+      },
+      {
+        "date": "2026-07-09",
+        "index_value": 100.4513
+      },
+      {
+        "date": "2026-07-10",
+        "index_value": 101.0946
+      },
+      {
+        "date": "2026-07-13",
+        "index_value": 101.5398
+      },
+      {
+        "date": "2026-07-14",
+        "index_value": 98.9994
+      },
+      {
+        "date": "2026-07-15",
+        "index_value": 100.1674
+      },
+      {
+        "date": "2026-07-16",
+        "index_value": 100.2909
+      },
+      {
+        "date": "2026-07-20",
+        "index_value": 98.4696
+      },
+      {
+        "date": "2026-07-21",
+        "index_value": 98.6945
+      },
+      {
+        "date": "2026-07-22",
+        "index_value": 98.4562
+      },
+      {
+        "date": "2026-07-23",
+        "index_value": 100.1633
+      },
+      {
+        "date": "2026-07-24",
+        "index_value": 99.7588
+      },
+      {
+        "date": "2026-07-27",
+        "index_value": 99.2392
+      },
+      {
+        "date": "2026-07-28",
+        "index_value": 97.6082
+      },
+      {
+        "date": "2026-07-29",
+        "index_value": 97.5195
+      },
+      {
+        "date": "2026-07-30",
+        "index_value": 96.5258
+      },
+      {
+        "date": "2026-07-31",
+        "index_value": 96.2394
+      },
+      {
+        "date": "2026-08-03",
+        "index_value": 96.2948
+      },
+      {
+        "date": "2026-08-04",
+        "index_value": 99.273
+      },
+      {
+        "date": "2026-08-05",
+        "index_value": 99.2884
+      },
+      {
+        "date": "2026-08-06",
+        "index_value": 101.9466
+      },
+      {
+        "date": "2026-08-07",
+        "index_value": 102.2503
+      },
+      {
+        "date": "2026-08-10",
+        "index_value": 101.6484
+      },
+      {
+        "date": "2026-08-11",
+        "index_value": 102.045
+      },
+      {
+        "date": "2026-08-12",
+        "index_value": 102.3702
+      },
+      {
+        "date": "2026-08-13",
+        "index_value": 102.9093
+      },
+      {
+        "date": "2026-08-14",
+        "index_value": 104.4546
+      },
+      {
+        "date": "2026-08-18",
+        "index_value": 103.8701
+      },
+      {
+        "date": "2026-08-19",
+        "index_value": 102.9653
+      },
+      {
+        "date": "2026-08-20",
+        "index_value": 100.9063
+      },
+      {
+        "date": "2026-08-21",
+        "index_value": 101.1829
+      },
+      {
+        "date": "2026-08-24",
+        "index_value": 104.2549
+      },
+      {
+        "date": "2026-08-25",
+        "index_value": 102.554
+      },
+      {
+        "date": "2026-08-26",
+        "index_value": 103.0437
+      },
+      {
+        "date": "2026-08-27",
+        "index_value": 102.0564
+      },
+      {
+        "date": "2026-08-28",
+        "index_value": 103.6869
+      },
+      {
+        "date": "2026-08-31",
+        "index_value": 103.1903
+      },
+      {
+        "date": "2026-09-01",
+        "index_value": 103.0725
+      },
+      {
+        "date": "2026-09-02",
+        "index_value": 102.6327
+      },
+      {
+        "date": "2026-09-03",
+        "index_value": 103.2959
+      },
+      {
+        "date": "2026-09-04",
+        "index_value": 103.4056
+      },
+      {
+        "date": "2026-09-07",
+        "index_value": 103.7546
+      },
+      {
+        "date": "2026-09-08",
+        "index_value": 102.9555
+      },
+      {
+        "date": "2026-09-09",
+        "index_value": 102.9086
+      },
+      {
+        "date": "2026-09-10",
+        "index_value": 103.0532
+      },
+      {
+        "date": "2026-09-11",
+        "index_value": 102.8916
+      },
+      {
+        "date": "2026-09-14",
+        "index_value": 102.1676
+      },
+      {
+        "date": "2026-09-15",
+        "index_value": 102.3719
+      },
+      {
+        "date": "2026-09-16",
+        "index_value": 102.3569
+      },
+      {
+        "date": "2026-09-17",
+        "index_value": 102.9822
+      },
+      {
+        "date": "2026-09-18",
+        "index_value": 101.7406
+      },
+      {
+        "date": "2026-09-21",
+        "index_value": 102.9443
+      },
+      {
+        "date": "2026-09-22",
+        "index_value": 101.9473
+      },
+      {
+        "date": "2026-09-23",
+        "index_value": 101.8645
+      },
+      {
+        "date": "2026-09-28",
+        "index_value": 103.3145
+      },
+      {
+        "date": "2026-09-29",
+        "index_value": 103.6915
+      },
+      {
+        "date": "2026-09-30",
+        "index_value": 103.0024
+      },
+      {
+        "date": "2026-10-01",
+        "index_value": 103.3883
+      },
+      {
+        "date": "2026-10-02",
+        "index_value": 103.4532
+      },
+      {
+        "date": "2026-10-06",
+        "index_value": 103.3639
+      },
+      {
+        "date": "2026-10-07",
+        "index_value": 103.2675
+      },
+      {
+        "date": "2026-10-08",
+        "index_value": 103.3926
+      },
+      {
+        "date": "2026-10-12",
+        "index_value": 101.4979
+      },
+      {
+        "date": "2026-10-13",
+        "index_value": 100.8546
+      },
+      {
+        "date": "2026-10-14",
+        "index_value": 99.0138
+      },
+      {
+        "date": "2026-10-15",
+        "index_value": 95.0164
+      },
+      {
+        "date": "2026-10-16",
+        "index_value": 95.9486
+      },
+      {
+        "date": "2026-10-19",
+        "index_value": 95.8498
+      },
+      {
+        "date": "2026-10-20",
+        "index_value": 94.0474
+      },
+      {
+        "date": "2026-10-21",
+        "index_value": 94.6284
+      },
+      {
+        "date": "2026-10-22",
+        "index_value": 92.8609
+      },
+      {
+        "date": "2026-10-23",
+        "index_value": 92.3832
+      },
+      {
+        "date": "2026-10-26",
+        "index_value": 89.3489
+      },
+      {
+        "date": "2026-10-27",
+        "index_value": 89.672
+      },
+      {
+        "date": "2026-10-28",
+        "index_value": 89.5311
+      },
+      {
+        "date": "2026-10-29",
+        "index_value": 89.7334
+      },
+      {
+        "date": "2026-10-30",
+        "index_value": 90.3895
+      },
+      {
+        "date": "2026-11-02",
+        "index_value": 90.434
+      },
+      {
+        "date": "2026-11-03",
+        "index_value": 90.2734
+      },
+      {
+        "date": "2026-11-04",
+        "index_value": 90.1238
+      },
+      {
+        "date": "2026-11-05",
+        "index_value": 90.2211
+      },
+      {
+        "date": "2026-11-06",
+        "index_value": 90.236
+      },
+      {
+        "date": "2026-11-09",
+        "index_value": 90.5876
+      },
+      {
+        "date": "2026-11-10",
+        "index_value": 90.8938
+      },
+      {
+        "date": "2026-11-11",
+        "index_value": 91.4649
+      },
+      {
+        "date": "2026-11-12",
+        "index_value": 90.9112
+      },
+      {
+        "date": "2026-11-13",
+        "index_value": 91.4318
+      },
+      {
+        "date": "2026-11-16",
+        "index_value": 91.0573
+      },
+      {
+        "date": "2026-11-17",
+        "index_value": 90.7178
+      },
+      {
+        "date": "2026-11-18",
+        "index_value": 90.5198
+      },
+      {
+        "date": "2026-11-19",
+        "index_value": 91.3939
+      },
+      {
+        "date": "2026-11-20",
+        "index_value": 90.5013
+      },
+      {
+        "date": "2026-11-23",
+        "index_value": 87.8212
+      },
+      {
+        "date": "2026-11-24",
+        "index_value": 90.3225
+      },
+      {
+        "date": "2026-11-25",
+        "index_value": 91.6838
+      },
+      {
+        "date": "2026-11-26",
+        "index_value": 91.2458
+      },
+      {
+        "date": "2026-11-27",
+        "index_value": 92.2894
+      },
+      {
+        "date": "2026-11-30",
+        "index_value": 93.757
+      },
+      {
+        "date": "2026-12-01",
+        "index_value": 94.1264
+      }
+    ],
+    "comparison_basis": "same_window",
+    "comparison_window": {
+      "start": "2026-10-19",
+      "end": "2026-12-01",
+      "points": 32,
+      "basis": "intersection_of_live_and_backtest_index_dates"
+    },
+    "live_window_return_pct": 0.3144,
+    "backtest_window_return_pct": -1.798,
+    "live_month_to_date_return_pct": -0.0838,
+    "backtest_full_window_return_pct": -5.8736
+  },
+  "holding_period_distribution": {
+    "by_symbol": [
+      {
+        "symbol": "068270",
+        "name": "셀트리온",
+        "days_held": 12
+      },
+      {
+        "symbol": "145020",
+        "name": "휴젤",
+        "days_held": 3
+      },
+      {
+        "symbol": "008930",
+        "name": "한미사이언스",
+        "days_held": 2
+      }
+    ],
+    "median_days": 3.0,
+    "max_days": 12,
+    "mean_days": 5.67
+  },
+  "market_context": {
+    "as_of": "2026-12-01",
+    "next_trading_day": "2026-12-02",
+    "recommendation": "trade_normal",
+    "macro_sentiment": "neutral",
+    "key_themes": [
+      "[2026-12-01 시황] 외인 4일 연속 순매수, 3거래일 4.9조원 매수로 단기 매수 모멘텀 강함",
+      "[2026-12-01 시황] 보유 종목 중 008930·068270 외인/기관 연속매수 신호 유지",
+      "[2026-12-01 시황] 베어 레짐·고변동성 환경에서 경제심리 1년 7개월 최저 수준",
+      "[2026-12-01 시황] 미국 기술주 강세 동반, 12월 연준 금리 인상 예고(확정 아님)"
+    ],
+    "key_themes_en": [
+      "[2026-12-01 report] Foreign investors' 4-day consecutive net buying with ~4.9 trillion won inflow over 3 sessions shows strong short-term momentum",
+      "[2026-12-01 report] Holdings 008930 and 068270 maintain foreign/institutional consecutive buying signals",
+      "[2026-12-01 report] Bear regime and high volatility persist; economic sentiment at 1.5-year low",
+      "[2026-12-01 report] US tech strength spillover; Fed rate hike in December signaled but not confirmed"
+    ],
+    "per_symbol_notes": {
+      "008930": "[2026-12-01 시황] 외인 5일 순매수 +181,420주, 연속매수 4일 지속 → 매수 신호 강함",
+      "068270": "[2026-12-01 시황] 외인 순매수 +215,026주, 기관 강매수 +235,753주, 연속매수 2일 → 기관·외인 동시 매수",
+      "145020": "[2026-12-01 시황] 외인 순매도 -10,825주 신호 약함, 기관 매수 +21,197주로 부분 상쇄"
+    },
+    "per_symbol_notes_en": {
+      "008930": "[2026-12-01 report] Foreign net buying +181,420 shares over 5 days, 4-day consecutive buying streak → strong buy signal",
+      "068270": "[2026-12-01 report] Foreign net buying +215,026 shares, institutional strong buying +235,753 shares, 2-day consecutive buying → dual institutional-foreign support",
+      "145020": "[2026-12-01 report] Foreign net selling -10,825 shares signals weakness, partially offset by institutional buying +21,197 shares"
+    },
+    "rationale_kr": "[2026-12-02 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.07% (12:31 KST) · KOSDAQ +0.63% (12:31 KST)\nS&P 500 +0.81% (2026-12-01 미국 정규장 종가, KIS) · Nasdaq Composite +1.31% (2026-12-01 미국 정규장 종가, KIS) · DJIA +0.22% (2026-12-01 미국 정규장 종가, KIS)\n[2026-12-01 시황] 직전 거래일 종가 대비 — KOSPI +1.21% (2026-12-01T15:30:00+09:00 분봉, KIS) · KOSDAQ -0.66% (2026-12-01T15:30:00+09:00 분봉, KIS) · S&P 500 +0.65% (2026-11-30 미국 정규장 종가, KIS) · Nasdaq Composite +1.45% (2026-11-30 미국 정규장 종가, KIS) · DJIA +0.10% (2026-11-30 미국 정규장 종가, KIS)\n미국 12월 금리 인상은 예고 단계(확정 아님)이므로 현재 매매 결정의 1차 근거로 삼지 않는다.",
+    "rationale_en": "[2026-12-02 KIS minute bars vs previous close] KOSPI +1.07% (12:31 KST) · KOSDAQ +0.63% (12:31 KST)\nS&P 500 +0.81% (2026-12-01 US session close, KIS) · Nasdaq Composite +1.31% (2026-12-01 US session close, KIS) · DJIA +0.22% (2026-12-01 US session close, KIS)\n[2026-12-01 report] Versus previous close — KOSPI +1.21% (2026-12-01T15:30:00+09:00 minute bar, KIS) · KOSDAQ -0.66% (2026-12-01T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.65% (2026-11-30 US session close, KIS) · Nasdaq Composite +1.45% (2026-11-30 US session close, KIS) · DJIA +0.10% (2026-11-30 US session close, KIS)\nThe Fed's December rate hike remains signaled but not confirmed, so it does not serve as primary trading trigger.",
+    "input_tokens": 74171,
+    "output_tokens": 5294,
+    "iterations": 4,
+    "generated_at": "2026-12-01T16:33:38",
+    "status": "ok",
+    "tools_summary": {
+      "count": 9,
+      "names": [
+        "fetch_article_body",
+        "read_market_indicators",
+        "search_news"
+      ]
+    },
+    "news_sources": [
+      {
+        "title": "[12월 1주차] 금리(IR) 전망 - KB Think",
+        "source": "KB Think",
+        "published": "2026-12-01T14:00:18+09:00",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qal9mVUJpajVFd3VzVGZCTGxjcGZJQzRsN3dfUXhGQXg2dUdPRE91WGVwN0hZVmFNU1NTSDk2ZHVwbGdwQUgzSmRzNkZWVGtHRWRfM1plY2s0SUpYcGVoVWYxY3U2WE5zRVBmeQ?oc=5"
+      },
+      {
+        "title": "코스피 겨우 5천선 회복했는데..\"韓 장기간 '고금리' 시대 도래한다\" - YTN",
+        "source": "YTN",
+        "published": "2026-12-01T11:13:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tY2RkUFNaMkUwSlVBOUtScnp4a2hDUE9vRlJpejJ3TF9rZGp3azdENEN3Ykpma3hXLTZqQl9tWUFmVEg1S0h5SUdkNmNxTWpKYjFza3MtVHVlMFNJR1Z4Q0JXaGMyazBVQVlfQzFUMkg2eThTMEE?oc=5"
+      },
+      {
+        "title": "미 기업 실적·고금리 매력에…기관 해외증권 잔액 사상 최대 - 뉴스웍스",
+        "source": "뉴스웍스",
+        "published": "2026-12-01T13:17:22+09:00",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xOUsweFhvQlNZSUJPNUhnQ3BMUDAwV3Jpcmk5U3hmUWljVnc4SzdFVzlBX3RXREhsaHhXOUhDVDM2cGdkaFNpWm11M3lrWGxXQzFORjhsV2czdXlVbmdMSm9CY2FFVDNpSnlCOFRLd9IBc0FVX3lxTE4wMHJsX3JuQUhJbV9mZ2FIVWRxZFBJejZETmNiRTdnT1VfajVCWGNyYUk0RWJONkIyMGpWMnozVWpmYVhSeXJGMmoydDVRN0w5eTBDQ2FOMzlONmJJQWc4QTVfMVhrWU1YS1pGVW9QenVWNjg?oc=5"
+      },
+      {
+        "title": "한은 기준금리 3.25%…미국 11월 고용, 12월 연준 결정에 어떤 변수 될까 - 내외뉴스통신",
+        "source": "내외뉴스통신",
+        "published": "2026-12-01T11:17:40+09:00",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRVFWNzB4TF9fOVJqM2lob0RvbnZtbHFuX2dfa0ZmT3BtRkhBSWZjLVdxVGZqMlh5bzVlSTBaenY1RWRCSXptTkQ5UENxN3dZdmxia3F5bFFTcFFWbGlNeGVNaXh0X3UzWUJySNIBcEFVX3lxTE9xOGk1NGdqMWVzR3Y2VlB3OEg2U09RMkF2RDV4QzgxMTVSSDVKSEFBTVRZcm5rR2pHTXg0RTR0N1dzOS1mcmgtZm1XQlFDZ3B2ZmlUaHRyRWRRdW5BNWZHdVBCTGFadUEyb0lBdVc1dnU?oc=5"
+      },
+      {
+        "title": "한국은행의 강한 성장 전망, 원화에도 강세 영향 - KB Think",
+        "source": "KB Think",
+        "published": "2026-12-01T10:54:38+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VRUNMU0Q5eWQ1TzY2bGRZN2NGWXptLW9DQW9xSWVyd3Z2V0RLajFfV3RzWjdwOWlORlBGLWI3NmptdURzODZSRUxWa2IzSnJqZUdSdEF6N1BFRzRaaDhoOS1B?oc=5"
+      },
+      {
+        "title": "금리 또 오르고 연말 차환 다가오고···카드업계 깊어지는 ‘조달 딜레마’ - 시사저널e",
+        "source": "시사저널e",
+        "published": "2026-11-30T16:47:40+09:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3TGtSQTZ4QkhVQTlKVGFPajZwRlJIMFFoSWFBUi1mTjV0UEsyemdXN2xsNVRmWmdnQ2ZYRUFUNGV4SV85M18wN01sVTVLT2FqZTdxVFlQMGN3RHliU1F4VkpWWVJGQ0wzbWVlQ1hYTjczYXQ5NGfSAXZBVV95cUxQd0xrUkE2eEJIVUE5SlRhT2o2cEZSSDBRaElhQVItZk41dFBLMnpnVzdsbDVUZlpnZ0NmWEVBVDRleElfOTNfMDdNbFU1S09hamU3cVRZUDBjd0R5YlNReFZKVllSRkNMM21lZUNYWE43M2F0OTRn?oc=5"
+      },
+      {
+        "title": "경제심리 1년 7개월 만 최저…주가 급등락·한은 금리 인상에 ‘꽁꽁’ - 서울경제TV",
+        "source": "서울경제TV",
+        "published": "2026-12-01T09:07:31+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Wl9ia0o2aHhfbHN4LUlXQmlqZUhVT3RVTDd3WkE0NW1XUnFZMDdLVGxBQmVZUHV4WUdHbzNKXzVPTTZxMjF5bmZFOGl3UUVSeGlZV082c1BSRFRoQXRGdURJR2Y?oc=5"
+      },
+      {
+        "title": "[채권-주간] 매파적 금통위 후 적정금리 찾기…커브 플랫 전망 - 연합인포맥스",
+        "source": "연합인포맥스",
+        "published": "2026-11-29T13:00:02+09:00",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vR2lIeDJBZVkzcmdVNng3UFlyWDd5eUExczdEMHJYNm9EcW5rcndVcENOMHZNSXpjcGFZSGh6eDhLNURsMERrdHJmSUEzUjdoNWE0REM0dEU2SkcxMjVIekRKWHlqRl9SMHNHNHlNQlU?oc=5"
+      },
+      {
+        "title": "“AI 거품 터지면 한국이 직격탄”…블룸버그, 한은 금리 인상에 던진 섬뜩한 경고 - 데일리25",
+        "source": "데일리25",
+        "published": "2026-12-01T12:15:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zdGNlX2t6WUVCdVkyYTMzZm1MMERQRk1tbmYzNV92UnpxNXQ3dXdDR1V1bTViWm5tUjc2YnVQUlhxa0FiRUdHZEQ4aElVSWRSeGM0aGp3T1FOaFNJb1Myd0NIYnJMRFRjTkxDTg?oc=5"
+      },
+      {
+        "title": "물가 둔화에도 부담 여전…힘 받는 11월 금리인상론 - 쿠키뉴스",
+        "source": "쿠키뉴스",
+        "published": "2026-11-30T20:31:01+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jUHNWTEpXdVFXLWZJdVNsMWZJUUVPMW5IU01adkR5QTIyTFV5ekpxb1kzR0xkcXFCcEp3QVRha1NFSTJQR0lrSTVoRzNaUFZnRE5uRUMxTG1ndnBHQ0p2UDZ6QQ?oc=5"
+      }
+    ],
+    "news_sources_total": 38,
+    "news_provider": "upstarnews_api"
+  },
+  "generated_at": "2026-12-02T12:31:49",
+  "canary": {
+    "as_of": "2026-12-02",
+    "generated_at": "2026-12-02T12:05:00",
+    "first_trading_day": "2026-09-14",
+    "live_since": "2026-09-04",
+    "summary": {
+      "latest_holdings_count": 1,
+      "today_return_pct": 0.1208,
+      "today_realized_pl_pct": 0.0,
+      "month_return_pct": 0.007,
+      "month_realized_pl_pct": null,
+      "realized_pl_30d_pct": -0.6356,
+      "cycles_30d": 64,
+      "cycles_held_30d": 64,
+      "orders_sent_30d": 0,
+      "fills_30d": 1,
+      "avg_slippage_bps_30d": 0.0,
+      "strategy_version": 0,
+      "month_cash_flow_adjusted_return_pct": 0.007,
+      "today_cash_flow_adjusted_return_pct": 0.1208
+    },
+    "portfolio_index": [
+      {
+        "date": "2026-09-14",
+        "index_value": 100.0,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-15",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-16",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-17",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-18",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-21",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-22",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-23",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-28",
+        "index_value": 100.0084,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-29",
+        "index_value": 99.7571,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-09-30",
+        "index_value": 99.7571,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-01",
+        "index_value": 99.7741,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-02",
+        "index_value": 99.7741,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-06",
+        "index_value": 99.7071,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-07",
+        "index_value": 99.5596,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-08",
+        "index_value": 99.5932,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-12",
+        "index_value": 99.5563,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-13",
+        "index_value": 99.4893,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-14",
+        "index_value": 99.3453,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-15",
+        "index_value": 98.8812,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-16",
+        "index_value": 98.8812,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-19",
+        "index_value": 98.7472,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-20",
+        "index_value": 98.0185,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-21",
+        "index_value": 97.9029,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-22",
+        "index_value": 97.6214,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-23",
+        "index_value": 97.2327,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-26",
+        "index_value": 97.1155,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-27",
+        "index_value": 97.2395,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-28",
+        "index_value": 97.2863,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-29",
+        "index_value": 97.1708,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-10-30",
+        "index_value": 97.0937,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-02",
+        "index_value": 97.1038,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-03",
+        "index_value": 97.2814,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-04",
+        "index_value": 97.3384,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-05",
+        "index_value": 97.6668,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-06",
+        "index_value": 97.3284,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-09",
+        "index_value": 97.3965,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-10",
+        "index_value": 97.44,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-11",
+        "index_value": 97.4601,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-12",
+        "index_value": 97.3662,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-13",
+        "index_value": 97.3695,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-16",
+        "index_value": 97.0612,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-17",
+        "index_value": 96.9287,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-18",
+        "index_value": 97.0302,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-19",
+        "index_value": 96.9816,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-20",
+        "index_value": 96.8579,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-23",
+        "index_value": 96.6811,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-24",
+        "index_value": 96.9948,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-25",
+        "index_value": 97.1925,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-26",
+        "index_value": 97.2025,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-27",
+        "index_value": 97.159,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-11-30",
+        "index_value": 97.2126,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-12-01",
+        "index_value": 97.1021,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-12-02",
+        "index_value": 97.2194,
+        "holdings_count": null
+      }
+    ],
+    "daily_profit_loss": [
+      {
+        "date": "2026-09-14",
+        "return_pct": null,
+        "realized_pl_pct": null,
+        "external_cash_flow": false,
+        "return_method": "baseline",
+        "return_note": "first_snapshot_no_return"
+      },
+      {
+        "date": "2026-09-15",
+        "return_pct": 0.0084,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-16",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-17",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-18",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-21",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-22",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": true,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-23",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": true,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-28",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": true,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-29",
+        "return_pct": -0.2513,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-09-30",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-01",
+        "return_pct": 0.0171,
+        "realized_pl_pct": -0.2348,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-02",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-06",
+        "return_pct": -0.0672,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-07",
+        "return_pct": -0.1479,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-08",
+        "return_pct": 0.0337,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-12",
+        "return_pct": -0.037,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-13",
+        "return_pct": -0.0673,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-14",
+        "return_pct": -0.1448,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-15",
+        "return_pct": -0.4671,
+        "realized_pl_pct": -0.8989,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-16",
+        "return_pct": 0.0,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-19",
+        "return_pct": -0.1355,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-20",
+        "return_pct": -0.738,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-21",
+        "return_pct": -0.1179,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-22",
+        "return_pct": -0.2875,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-23",
+        "return_pct": -0.3982,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-26",
+        "return_pct": -0.1206,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-27",
+        "return_pct": 0.1277,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-28",
+        "return_pct": 0.0482,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-29",
+        "return_pct": -0.1188,
+        "realized_pl_pct": -1.1349,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-10-30",
+        "return_pct": -0.0793,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-02",
+        "return_pct": 0.0104,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-03",
+        "return_pct": 0.1829,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-04",
+        "return_pct": 0.0586,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-05",
+        "return_pct": 0.3374,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-06",
+        "return_pct": -0.3465,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-09",
+        "return_pct": 0.0699,
+        "realized_pl_pct": -0.6531,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-10",
+        "return_pct": 0.0447,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-11",
+        "return_pct": 0.0206,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-12",
+        "return_pct": -0.0963,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-13",
+        "return_pct": 0.0034,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-16",
+        "return_pct": -0.3166,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": true,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-17",
+        "return_pct": -0.1366,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-18",
+        "return_pct": 0.1048,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-19",
+        "return_pct": -0.0501,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-20",
+        "return_pct": -0.1276,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-23",
+        "return_pct": -0.1825,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-24",
+        "return_pct": 0.3245,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-25",
+        "return_pct": 0.2038,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": true,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-26",
+        "return_pct": 0.0103,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-27",
+        "return_pct": -0.0448,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-11-30",
+        "return_pct": 0.0552,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-12-01",
+        "return_pct": -0.1137,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-12-02",
+        "return_pct": 0.1208,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      }
+    ],
+    "monthly_profit_loss": [
+      {
+        "month": "2026-09",
+        "return_pct": -0.2429,
+        "realized_pl_pct": null,
+        "trading_days": 11,
+        "external_cash_flow": false,
+        "excluded_days": 0
+      },
+      {
+        "month": "2026-10",
+        "return_pct": -2.6699,
+        "realized_pl_pct": -2.2367,
+        "trading_days": 20,
+        "external_cash_flow": false,
+        "excluded_days": 0
+      },
+      {
+        "month": "2026-11",
+        "return_pct": 0.1225,
+        "realized_pl_pct": -0.6547,
+        "trading_days": 21,
+        "external_cash_flow": false,
+        "excluded_days": 0
+      },
+      {
+        "month": "2026-12",
+        "return_pct": 0.007,
+        "realized_pl_pct": null,
+        "trading_days": 2,
+        "external_cash_flow": false,
+        "excluded_days": 0
+      }
+    ],
+    "current_holdings": [
+      {
+        "symbol": "030190",
+        "name": "NICE평가정보",
+        "return_pct": 0.6421
+      }
+    ],
+    "per_symbol_returns": [
+      {
+        "symbol": "030190",
+        "name": "NICE평가정보",
+        "realized_return_pct": null,
+        "current_return_pct": 0.6421,
+        "total_return_pct": 0.6421,
+        "still_held": true,
+        "buy_count": 1,
+        "sell_count": 0
+      },
+      {
+        "symbol": "012630",
+        "name": "HDC",
+        "realized_return_pct": -2.5048,
+        "current_return_pct": null,
+        "total_return_pct": -2.5048,
+        "still_held": false,
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "symbol": "086450",
+        "name": "동국제약",
+        "realized_return_pct": -7.2125,
+        "current_return_pct": null,
+        "total_return_pct": -7.2125,
+        "still_held": false,
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "symbol": "000240",
+        "name": "한국앤컴퍼니",
+        "realized_return_pct": -12.4046,
+        "current_return_pct": null,
+        "total_return_pct": -12.4046,
+        "still_held": false,
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "symbol": "114810",
+        "name": "한솔아이원스",
+        "realized_return_pct": -17.0984,
+        "current_return_pct": null,
+        "total_return_pct": -17.0984,
+        "still_held": false,
+        "buy_count": 1,
+        "sell_count": 1
+      }
+    ],
+    "nav_integrity": {
+      "threshold_pct": 5.0,
+      "checked_points": 54,
+      "suspect_count": 0,
+      "status": "ok",
+      "suspects": [],
+      "excluded_return_days": [],
+      "cash_flow_realignments": [
+        {
+          "from_date": "2026-11-13",
+          "to_date": "2026-11-16",
+          "basis": "paired_with_next_point"
+        }
+      ]
+    },
+    "decision_stats_30d": {
+      "window_days": 30,
+      "cycles": 67,
+      "trade_reviews": 0,
+      "approved": 0,
+      "rejected": 0,
+      "modified": 0,
+      "drift_holds": 0,
+      "volatility_skips": 0,
+      "backtest_gate_failed": 67,
+      "stop_loss_triggered": 0
+    },
+    "account": "canary",
+    "trading_mode": "live"
+  }
+}
