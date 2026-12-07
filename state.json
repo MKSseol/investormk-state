@@ -6,10 +6,10 @@
   "first_trading_day": "2026-10-19",
   "live_since": null,
   "summary": {
-    "latest_holdings_count": 3,
-    "today_return_pct": 0.034,
+    "latest_holdings_count": 2,
+    "today_return_pct": 0.014,
     "today_realized_pl_pct": 0.0,
-    "month_return_pct": -0.2671,
+    "month_return_pct": -0.2871,
     "month_realized_pl_pct": null,
     "realized_pl_30d_pct": null,
     "cycles_30d": 61,
@@ -18,8 +18,8 @@
     "fills_30d": 11,
     "avg_slippage_bps_30d": 17.332380890043886,
     "strategy_version": 3,
-    "month_cash_flow_adjusted_return_pct": -0.2671,
-    "today_cash_flow_adjusted_return_pct": 0.034
+    "month_cash_flow_adjusted_return_pct": -0.2871,
+    "today_cash_flow_adjusted_return_pct": 0.014
   },
   "strategy": {
     "version": 3,
@@ -214,7 +214,7 @@
     },
     {
       "date": "2026-12-07",
-      "index_value": 99.9926,
+      "index_value": 99.9726,
       "holdings_count": null
     }
   ],
@@ -501,7 +501,7 @@
     },
     {
       "date": "2026-12-07",
-      "return_pct": 0.034,
+      "return_pct": 0.014,
       "realized_pl_pct": 0.0,
       "external_cash_flow": false,
       "return_method": "cash_flow_adjusted_daily_return",
@@ -569,7 +569,7 @@
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
       "trading_days": 1,
-      "return_pct": 0.034,
+      "return_pct": 0.014,
       "realized_pl_pct": 0.0,
       "excluded_days": 0
     }
@@ -593,7 +593,7 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -0.2671,
+      "return_pct": -0.2871,
       "realized_pl_pct": null,
       "trading_days": 5,
       "external_cash_flow": false,
@@ -611,17 +611,12 @@
     {
       "symbol": "008930",
       "name": "한미사이언스",
-      "return_pct": -9.0909
+      "return_pct": -7.9545
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": 1.8648
-    },
-    {
-      "symbol": "145020",
-      "name": "휴젤",
-      "return_pct": -3.6965
+      "return_pct": 1.1655
     }
   ],
   "per_symbol_returns": [
@@ -639,8 +634,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": 1.8648,
-      "total_return_pct": 1.8648,
+      "current_return_pct": 1.1655,
+      "total_return_pct": 1.1655,
       "still_held": true,
       "buy_count": 2,
       "sell_count": 0
@@ -696,16 +691,6 @@
       "sell_count": 1
     },
     {
-      "symbol": "145020",
-      "name": "휴젤",
-      "realized_return_pct": null,
-      "current_return_pct": -3.6965,
-      "total_return_pct": -3.6965,
-      "still_held": true,
-      "buy_count": 1,
-      "sell_count": 0
-    },
-    {
       "symbol": "251970",
       "name": "펌텍코리아",
       "realized_return_pct": -7.418,
@@ -714,6 +699,16 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
+    },
+    {
+      "symbol": "008930",
+      "name": "한미사이언스",
+      "realized_return_pct": null,
+      "current_return_pct": -7.9545,
+      "total_return_pct": -7.9545,
+      "still_held": true,
+      "buy_count": 2,
+      "sell_count": 0
     },
     {
       "symbol": "383220",
@@ -726,16 +721,6 @@
       "sell_count": 1
     },
     {
-      "symbol": "008930",
-      "name": "한미사이언스",
-      "realized_return_pct": null,
-      "current_return_pct": -9.0909,
-      "total_return_pct": -9.0909,
-      "still_held": true,
-      "buy_count": 2,
-      "sell_count": 0
-    },
-    {
       "symbol": "096530",
       "name": "씨젠",
       "realized_return_pct": -9.6946,
@@ -744,6 +729,16 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
+    },
+    {
+      "symbol": "145020",
+      "name": "휴젤",
+      "realized_return_pct": null,
+      "current_return_pct": null,
+      "total_return_pct": null,
+      "still_held": false,
+      "buy_count": 1,
+      "sell_count": 0
     }
   ],
   "recent_trades": [
@@ -754,7 +749,7 @@
       "name": "한미사이언스",
       "side": "buy",
       "average_filled_price": 61800,
-      "current_price": 56000,
+      "current_price": 56700,
       "order_date": "20261202",
       "order_time": "095930",
       "cancelled": false
@@ -766,7 +761,7 @@
       "name": "한미사이언스",
       "side": "buy",
       "average_filled_price": 61400,
-      "current_price": 56000,
+      "current_price": 56700,
       "order_date": "20261201",
       "order_time": "100240",
       "cancelled": false
@@ -778,7 +773,7 @@
       "name": "휴젤",
       "side": "buy",
       "average_filled_price": 204250,
-      "current_price": 196700,
+      "current_price": null,
       "order_date": "20261130",
       "order_time": "095223",
       "cancelled": false
@@ -802,7 +797,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 218500,
+      "current_price": 217000,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -814,7 +809,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 218500,
+      "current_price": 217000,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1025,10 +1020,10 @@
     }
   ],
   "llm_usage_30d": {
-    "input_tokens": 1455209,
-    "output_tokens": 78052,
-    "calls": 50,
-    "cost_usd_estimate": 1.8455,
+    "input_tokens": 1522554,
+    "output_tokens": 79928,
+    "calls": 51,
+    "cost_usd_estimate": 1.9222,
     "by_event": {
       "trade_review": {
         "calls": 29,
@@ -1037,10 +1032,10 @@
         "cost_usd": 0.5434
       },
       "reflection": {
-        "calls": 20,
-        "input_tokens": 1085115,
-        "output_tokens": 40342,
-        "cost_usd": 1.2868
+        "calls": 21,
+        "input_tokens": 1152460,
+        "output_tokens": 42218,
+        "cost_usd": 1.3636
       },
       "strategy_update_rejected": {
         "calls": 1,
@@ -1580,7 +1575,7 @@
     },
     "live_window_return_pct": -0.0414,
     "backtest_window_return_pct": -15.5537,
-    "live_month_to_date_return_pct": -0.2671,
+    "live_month_to_date_return_pct": -0.2871,
     "backtest_full_window_return_pct": -17.7351
   },
   "holding_period_distribution": {
@@ -1591,19 +1586,14 @@
         "days_held": 15
       },
       {
-        "symbol": "145020",
-        "name": "휴젤",
-        "days_held": 6
-      },
-      {
         "symbol": "008930",
         "name": "한미사이언스",
         "days_held": 5
       }
     ],
-    "median_days": 6.0,
+    "median_days": 10.0,
     "max_days": 15,
-    "mean_days": 8.67
+    "mean_days": 10.0
   },
   "market_context": {
     "as_of": "2026-12-04",
@@ -1626,8 +1616,8 @@
     "per_symbol_notes_en": {
       "008930": "[2026-12-04 report] Foreign investors maintain 7-day consecutive buying but market crash impact requires monitoring"
     },
-    "rationale_kr": "[2026-12-07 KIS 분봉 · 전 거래일 종가 대비] KOSPI -0.19% (09:35 KST) · KOSDAQ +0.06% (09:35 KST)\nS&P 500 -1.47% (2026-12-04 미국 정규장 종가, KIS) · Nasdaq Composite -2.37% (2026-12-04 미국 정규장 종가, KIS) · DJIA -0.77% (2026-12-04 미국 정규장 종가, KIS)\n[2026-12-04 시황] 직전 거래일 종가 대비 — KOSPI -5.02% (2026-12-04T15:30:00+09:00 분봉, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 분봉, KIS) · S&P 500 +0.06% (2026-12-03 미국 정규장 종가, KIS) · Nasdaq Composite +0.34% (2026-12-03 미국 정규장 종가, KIS) · DJIA -0.20% (2026-12-03 미국 정규장 종가, KIS)\nOpenAI 매출 둔화 보도(WSJ, 2026-12-03)와 트럼프 대통령의 젠슨황 CEO 지지 철회 시사로 미국발 AI/반도체 밸류체인 불안이 확산되었습니다.",
-    "rationale_en": "[2026-12-07 KIS minute bars vs previous close] KOSPI -0.19% (09:35 KST) · KOSDAQ +0.06% (09:35 KST)\nS&P 500 -1.47% (2026-12-04 US session close, KIS) · Nasdaq Composite -2.37% (2026-12-04 US session close, KIS) · DJIA -0.77% (2026-12-04 US session close, KIS)\n[2026-12-04 report] Versus previous close — KOSPI -5.02% (2026-12-04T15:30:00+09:00 minute bar, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.06% (2026-12-03 US session close, KIS) · Nasdaq Composite +0.34% (2026-12-03 US session close, KIS) · DJIA -0.20% (2026-12-03 US session close, KIS)\nOpenAI revenue slowdown (WSJ report, 2026-12-03) and Trump's hint of withdrawing support for Jensen Huang have spread uncertainty in the US AI/semiconductor value chain.",
+    "rationale_kr": "[2026-12-07 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.00% (12:00 KST) · KOSDAQ +0.45% (12:00 KST)\nS&P 500 -1.47% (2026-12-04 미국 정규장 종가, KIS) · Nasdaq Composite -2.37% (2026-12-04 미국 정규장 종가, KIS) · DJIA -0.77% (2026-12-04 미국 정규장 종가, KIS)\n[2026-12-04 시황] 직전 거래일 종가 대비 — KOSPI -5.02% (2026-12-04T15:30:00+09:00 분봉, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 분봉, KIS) · S&P 500 +0.06% (2026-12-03 미국 정규장 종가, KIS) · Nasdaq Composite +0.34% (2026-12-03 미국 정규장 종가, KIS) · DJIA -0.20% (2026-12-03 미국 정규장 종가, KIS)\nOpenAI 매출 둔화 보도(WSJ, 2026-12-03)와 트럼프 대통령의 젠슨황 CEO 지지 철회 시사로 미국발 AI/반도체 밸류체인 불안이 확산되었습니다.",
+    "rationale_en": "[2026-12-07 KIS minute bars vs previous close] KOSPI +1.00% (12:00 KST) · KOSDAQ +0.45% (12:00 KST)\nS&P 500 -1.47% (2026-12-04 US session close, KIS) · Nasdaq Composite -2.37% (2026-12-04 US session close, KIS) · DJIA -0.77% (2026-12-04 US session close, KIS)\n[2026-12-04 report] Versus previous close — KOSPI -5.02% (2026-12-04T15:30:00+09:00 minute bar, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.06% (2026-12-03 US session close, KIS) · Nasdaq Composite +0.34% (2026-12-03 US session close, KIS) · DJIA -0.20% (2026-12-03 US session close, KIS)\nOpenAI revenue slowdown (WSJ report, 2026-12-03) and Trump's hint of withdrawing support for Jensen Huang have spread uncertainty in the US AI/semiconductor value chain.",
     "input_tokens": 65795,
     "output_tokens": 4659,
     "iterations": 4,
@@ -1706,10 +1696,10 @@
     "news_sources_total": 32,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-07T09:36:07",
+  "generated_at": "2026-12-07T12:01:00",
   "canary": {
     "as_of": "2026-12-07",
-    "generated_at": "2026-12-07T09:35:25",
+    "generated_at": "2026-12-07T12:00:30",
     "first_trading_day": "2026-09-14",
     "live_since": "2026-09-09",
     "summary": {
@@ -2511,7 +2501,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": -0.2919
+        "return_pct": -0.3503
       }
     ],
     "per_symbol_returns": [
@@ -2519,8 +2509,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": -0.2919,
-        "total_return_pct": -0.2919,
+        "current_return_pct": -0.3503,
+        "total_return_pct": -0.3503,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
