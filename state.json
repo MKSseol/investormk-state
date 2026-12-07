@@ -1,25 +1,25 @@
 {
   "schema_version": 7,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "window_days": 90,
   "trading_mode": "paper",
   "first_trading_day": "2026-10-19",
   "live_since": null,
   "summary": {
     "latest_holdings_count": 3,
-    "today_return_pct": -1.897,
-    "today_realized_pl_pct": null,
-    "month_return_pct": -0.301,
+    "today_return_pct": 0.034,
+    "today_realized_pl_pct": 0.0,
+    "month_return_pct": -0.2671,
     "month_realized_pl_pct": null,
     "realized_pl_30d_pct": null,
-    "cycles_30d": 60,
+    "cycles_30d": 61,
     "cycles_held_30d": 2,
-    "orders_sent_30d": 10,
-    "fills_30d": 10,
+    "orders_sent_30d": 11,
+    "fills_30d": 11,
     "avg_slippage_bps_30d": 17.332380890043886,
     "strategy_version": 3,
-    "month_cash_flow_adjusted_return_pct": -0.301,
-    "today_cash_flow_adjusted_return_pct": null
+    "month_cash_flow_adjusted_return_pct": -0.2671,
+    "today_cash_flow_adjusted_return_pct": 0.034
   },
   "strategy": {
     "version": 3,
@@ -210,6 +210,11 @@
     {
       "date": "2026-12-04",
       "index_value": 99.9586,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-12-07",
+      "index_value": 99.9926,
       "holdings_count": null
     }
   ],
@@ -493,6 +498,14 @@
       "external_cash_flow": false,
       "return_method": "cash_flow_adjusted_daily_return",
       "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-12-07",
+      "return_pct": 0.034,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
     }
   ],
   "weekly_profit_loss": [
@@ -551,6 +564,14 @@
       "return_pct": -0.2789,
       "realized_pl_pct": 0.0,
       "excluded_days": 0
+    },
+    {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "trading_days": 1,
+      "return_pct": 0.034,
+      "realized_pl_pct": 0.0,
+      "excluded_days": 0
     }
   ],
   "monthly_profit_loss": [
@@ -572,9 +593,9 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -0.301,
+      "return_pct": -0.2671,
       "realized_pl_pct": null,
-      "trading_days": 4,
+      "trading_days": 5,
       "external_cash_flow": false,
       "excluded_days": 0
     }
@@ -590,17 +611,17 @@
     {
       "symbol": "008930",
       "name": "한미사이언스",
-      "return_pct": -9.2532
+      "return_pct": -9.0909
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": 1.6317
+      "return_pct": 1.8648
     },
     {
       "symbol": "145020",
       "name": "휴젤",
-      "return_pct": -4.8715
+      "return_pct": -3.6965
     }
   ],
   "per_symbol_returns": [
@@ -618,8 +639,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": 1.6317,
-      "total_return_pct": 1.6317,
+      "current_return_pct": 1.8648,
+      "total_return_pct": 1.8648,
       "still_held": true,
       "buy_count": 2,
       "sell_count": 0
@@ -678,8 +699,8 @@
       "symbol": "145020",
       "name": "휴젤",
       "realized_return_pct": null,
-      "current_return_pct": -4.8715,
-      "total_return_pct": -4.8715,
+      "current_return_pct": -3.6965,
+      "total_return_pct": -3.6965,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -708,8 +729,8 @@
       "symbol": "008930",
       "name": "한미사이언스",
       "realized_return_pct": null,
-      "current_return_pct": -9.2532,
-      "total_return_pct": -9.2532,
+      "current_return_pct": -9.0909,
+      "total_return_pct": -9.0909,
       "still_held": true,
       "buy_count": 2,
       "sell_count": 0
@@ -733,7 +754,7 @@
       "name": "한미사이언스",
       "side": "buy",
       "average_filled_price": 61800,
-      "current_price": 55900,
+      "current_price": 56000,
       "order_date": "20261202",
       "order_time": "095930",
       "cancelled": false
@@ -745,7 +766,7 @@
       "name": "한미사이언스",
       "side": "buy",
       "average_filled_price": 61400,
-      "current_price": 55900,
+      "current_price": 56000,
       "order_date": "20261201",
       "order_time": "100240",
       "cancelled": false
@@ -757,7 +778,7 @@
       "name": "휴젤",
       "side": "buy",
       "average_filled_price": 204250,
-      "current_price": 194300,
+      "current_price": 196700,
       "order_date": "20261130",
       "order_time": "095223",
       "cancelled": false
@@ -781,7 +802,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 218000,
+      "current_price": 218500,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -793,7 +814,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 218000,
+      "current_price": 218500,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1001,37 +1022,25 @@
       "order_date": "20261021",
       "order_time": "093442",
       "cancelled": false
-    },
-    {
-      "ts": "2026-10-20T15:45:00",
-      "order_no": "0000012398",
-      "symbol": "131290",
-      "name": "티에스이",
-      "side": "sell",
-      "average_filled_price": 270000,
-      "current_price": null,
-      "order_date": "20261020",
-      "order_time": "093654",
-      "cancelled": false
     }
   ],
   "llm_usage_30d": {
-    "input_tokens": 1503671,
-    "output_tokens": 79453,
+    "input_tokens": 1455209,
+    "output_tokens": 78052,
     "calls": 50,
-    "cost_usd_estimate": 1.9009,
+    "cost_usd_estimate": 1.8455,
     "by_event": {
       "trade_review": {
-        "calls": 28,
-        "input_tokens": 346699,
-        "output_tokens": 36402,
-        "cost_usd": 0.5287
+        "calls": 29,
+        "input_tokens": 358216,
+        "output_tokens": 37046,
+        "cost_usd": 0.5434
       },
       "reflection": {
-        "calls": 21,
-        "input_tokens": 1145094,
-        "output_tokens": 42387,
-        "cost_usd": 1.357
+        "calls": 20,
+        "input_tokens": 1085115,
+        "output_tokens": 40342,
+        "cost_usd": 1.2868
       },
       "strategy_update_rejected": {
         "calls": 1,
@@ -1043,7 +1052,7 @@
   },
   "nav_integrity": {
     "threshold_pct": 5.0,
-    "checked_points": 35,
+    "checked_points": 36,
     "suspect_count": 0,
     "status": "ok",
     "suspects": [],
@@ -1052,553 +1061,549 @@
   },
   "decision_stats_30d": {
     "window_days": 30,
-    "cycles": 63,
-    "trade_reviews": 28,
-    "approved": 12,
+    "cycles": 61,
+    "trade_reviews": 29,
+    "approved": 13,
     "rejected": 31,
     "modified": 2,
     "drift_holds": 34,
     "volatility_skips": 0,
-    "backtest_gate_failed": 61,
+    "backtest_gate_failed": 59,
     "stop_loss_triggered": 0
   },
   "backtest_comparison": {
-    "live_30d_return_pct": 0.0295,
-    "backtest_recent_return_pct": -2.4527,
-    "backtest_recent_sharpe": -0.7938,
-    "gap_pct": 2.4822,
-    "last_backtest_at": "2026-12-04T14:42:58",
+    "live_30d_return_pct": -0.0414,
+    "backtest_recent_return_pct": -15.5537,
+    "backtest_recent_sharpe": -1.2945,
+    "gap_pct": 15.5123,
+    "last_backtest_at": "2026-12-07T09:31:48",
     "backtest_window_days": 180,
     "universe_source": "full-listed",
     "universe_size": 299,
     "note": "같은 기간 비교; 과거 결정일별 재무 구조 베토 미재현",
     "backtest_index": [
       {
-        "date": "2026-06-08",
+        "date": "2026-06-10",
         "index_value": 100.0
       },
       {
-        "date": "2026-06-09",
-        "index_value": 100.6489
-      },
-      {
-        "date": "2026-06-10",
-        "index_value": 97.8592
-      },
-      {
         "date": "2026-06-11",
-        "index_value": 98.475
+        "index_value": 103.4205
       },
       {
         "date": "2026-06-12",
-        "index_value": 99.2754
+        "index_value": 103.8724
       },
       {
         "date": "2026-06-15",
-        "index_value": 102.1192
+        "index_value": 105.5102
       },
       {
         "date": "2026-06-16",
-        "index_value": 103.8811
+        "index_value": 104.5471
       },
       {
         "date": "2026-06-17",
-        "index_value": 104.7652
+        "index_value": 105.1964
       },
       {
         "date": "2026-06-18",
-        "index_value": 105.5757
+        "index_value": 105.0396
       },
       {
         "date": "2026-06-19",
-        "index_value": 105.2694
+        "index_value": 105.3498
       },
       {
         "date": "2026-06-22",
-        "index_value": 106.0694
+        "index_value": 105.6804
       },
       {
         "date": "2026-06-23",
-        "index_value": 102.6302
+        "index_value": 99.5725
       },
       {
         "date": "2026-06-24",
-        "index_value": 102.9722
+        "index_value": 101.1486
       },
       {
         "date": "2026-06-25",
-        "index_value": 105.1411
+        "index_value": 104.7034
       },
       {
         "date": "2026-06-26",
-        "index_value": 104.5514
+        "index_value": 104.0696
       },
       {
         "date": "2026-06-29",
-        "index_value": 104.0317
+        "index_value": 102.766
       },
       {
         "date": "2026-06-30",
-        "index_value": 104.9101
+        "index_value": 107.5113
       },
       {
         "date": "2026-07-01",
-        "index_value": 104.0818
+        "index_value": 108.1299
       },
       {
         "date": "2026-07-02",
-        "index_value": 100.7079
+        "index_value": 100.7438
       },
       {
         "date": "2026-07-03",
-        "index_value": 101.781
+        "index_value": 100.9509
       },
       {
         "date": "2026-07-06",
-        "index_value": 100.8491
+        "index_value": 98.7917
       },
       {
         "date": "2026-07-07",
-        "index_value": 101.4311
+        "index_value": 98.222
       },
       {
         "date": "2026-07-08",
-        "index_value": 100.0877
+        "index_value": 97.6802
       },
       {
         "date": "2026-07-09",
-        "index_value": 98.4401
+        "index_value": 97.5782
       },
       {
         "date": "2026-07-10",
-        "index_value": 99.5305
+        "index_value": 97.9714
       },
       {
         "date": "2026-07-13",
-        "index_value": 100.1482
+        "index_value": 97.9971
       },
       {
         "date": "2026-07-14",
-        "index_value": 96.5118
+        "index_value": 96.4767
       },
       {
         "date": "2026-07-15",
-        "index_value": 97.2935
+        "index_value": 97.5885
       },
       {
         "date": "2026-07-16",
-        "index_value": 98.1029
+        "index_value": 98.5507
       },
       {
         "date": "2026-07-20",
-        "index_value": 96.2069
+        "index_value": 96.3524
       },
       {
         "date": "2026-07-21",
-        "index_value": 96.5537
+        "index_value": 95.9641
       },
       {
         "date": "2026-07-22",
-        "index_value": 96.8935
+        "index_value": 96.6629
       },
       {
         "date": "2026-07-23",
-        "index_value": 98.8965
+        "index_value": 99.5564
       },
       {
         "date": "2026-07-24",
-        "index_value": 99.0194
+        "index_value": 98.9511
       },
       {
         "date": "2026-07-27",
-        "index_value": 98.0129
+        "index_value": 98.0239
       },
       {
         "date": "2026-07-28",
-        "index_value": 97.0836
+        "index_value": 93.9425
       },
       {
         "date": "2026-07-29",
-        "index_value": 96.9317
+        "index_value": 91.4703
       },
       {
         "date": "2026-07-30",
-        "index_value": 96.6662
+        "index_value": 94.5081
       },
       {
         "date": "2026-07-31",
-        "index_value": 96.3414
+        "index_value": 95.4594
       },
       {
         "date": "2026-08-03",
-        "index_value": 96.5103
+        "index_value": 94.8581
       },
       {
         "date": "2026-08-04",
-        "index_value": 98.7045
+        "index_value": 94.9827
       },
       {
         "date": "2026-08-05",
-        "index_value": 98.4547
+        "index_value": 95.7373
       },
       {
         "date": "2026-08-06",
-        "index_value": 100.2328
+        "index_value": 96.8901
       },
       {
         "date": "2026-08-07",
-        "index_value": 100.6975
+        "index_value": 96.6896
       },
       {
         "date": "2026-08-10",
-        "index_value": 99.3762
+        "index_value": 96.5835
       },
       {
         "date": "2026-08-11",
-        "index_value": 100.1115
+        "index_value": 95.5633
       },
       {
         "date": "2026-08-12",
-        "index_value": 99.7832
+        "index_value": 95.8496
       },
       {
         "date": "2026-08-13",
-        "index_value": 99.8347
+        "index_value": 96.5913
       },
       {
         "date": "2026-08-14",
-        "index_value": 101.6626
+        "index_value": 97.0043
       },
       {
         "date": "2026-08-18",
-        "index_value": 100.821
+        "index_value": 96.1123
       },
       {
         "date": "2026-08-19",
-        "index_value": 101.1342
+        "index_value": 95.2125
       },
       {
         "date": "2026-08-20",
-        "index_value": 100.4576
+        "index_value": 95.5772
       },
       {
         "date": "2026-08-21",
-        "index_value": 101.2849
+        "index_value": 95.7576
       },
       {
         "date": "2026-08-24",
-        "index_value": 103.4212
+        "index_value": 95.5199
       },
       {
         "date": "2026-08-25",
-        "index_value": 101.5003
+        "index_value": 97.7053
       },
       {
         "date": "2026-08-26",
-        "index_value": 102.6726
+        "index_value": 98.8772
       },
       {
         "date": "2026-08-27",
-        "index_value": 102.4735
+        "index_value": 100.8347
       },
       {
         "date": "2026-08-28",
-        "index_value": 104.1164
+        "index_value": 101.5137
       },
       {
         "date": "2026-08-31",
-        "index_value": 103.5544
+        "index_value": 101.6704
       },
       {
         "date": "2026-09-01",
-        "index_value": 102.8985
+        "index_value": 101.2081
       },
       {
         "date": "2026-09-02",
-        "index_value": 102.352
+        "index_value": 99.6076
       },
       {
         "date": "2026-09-03",
-        "index_value": 101.354
+        "index_value": 100.1413
       },
       {
         "date": "2026-09-04",
-        "index_value": 101.7793
+        "index_value": 101.217
       },
       {
         "date": "2026-09-07",
-        "index_value": 102.2181
+        "index_value": 103.7672
       },
       {
         "date": "2026-09-08",
-        "index_value": 101.2392
+        "index_value": 103.3751
       },
       {
         "date": "2026-09-09",
-        "index_value": 101.1936
+        "index_value": 104.581
       },
       {
         "date": "2026-09-10",
-        "index_value": 101.3358
+        "index_value": 105.0194
       },
       {
         "date": "2026-09-11",
-        "index_value": 101.1738
+        "index_value": 104.3734
       },
       {
         "date": "2026-09-14",
-        "index_value": 100.4479
+        "index_value": 103.4942
       },
       {
         "date": "2026-09-15",
-        "index_value": 100.6531
+        "index_value": 102.0895
       },
       {
         "date": "2026-09-16",
-        "index_value": 100.6394
+        "index_value": 102.1161
       },
       {
         "date": "2026-09-17",
-        "index_value": 101.2644
+        "index_value": 102.5116
       },
       {
         "date": "2026-09-18",
-        "index_value": 100.0215
+        "index_value": 101.0993
       },
       {
         "date": "2026-09-21",
-        "index_value": 101.2287
+        "index_value": 102.2897
       },
       {
         "date": "2026-09-22",
-        "index_value": 100.2295
+        "index_value": 102.4144
       },
       {
         "date": "2026-09-23",
-        "index_value": 100.1466
+        "index_value": 103.0783
       },
       {
         "date": "2026-09-28",
-        "index_value": 101.5998
+        "index_value": 102.3062
       },
       {
         "date": "2026-09-29",
-        "index_value": 101.9777
+        "index_value": 103.8513
       },
       {
         "date": "2026-09-30",
-        "index_value": 101.287
+        "index_value": 104.1959
       },
       {
         "date": "2026-10-01",
-        "index_value": 101.6738
+        "index_value": 107.1967
       },
       {
         "date": "2026-10-02",
-        "index_value": 101.7388
+        "index_value": 106.5024
       },
       {
         "date": "2026-10-06",
-        "index_value": 101.6493
+        "index_value": 109.7713
       },
       {
         "date": "2026-10-07",
-        "index_value": 101.5527
+        "index_value": 107.9035
       },
       {
         "date": "2026-10-08",
-        "index_value": 101.6781
+        "index_value": 108.3325
       },
       {
         "date": "2026-10-12",
-        "index_value": 99.7791
+        "index_value": 103.8598
       },
       {
         "date": "2026-10-13",
-        "index_value": 99.1344
+        "index_value": 103.4232
       },
       {
         "date": "2026-10-14",
-        "index_value": 97.2894
+        "index_value": 102.0616
       },
       {
         "date": "2026-10-15",
-        "index_value": 93.283
+        "index_value": 96.2814
       },
       {
         "date": "2026-10-16",
-        "index_value": 94.2173
+        "index_value": 97.1022
       },
       {
         "date": "2026-10-19",
-        "index_value": 94.1184
+        "index_value": 97.4168
       },
       {
         "date": "2026-10-20",
-        "index_value": 92.7685
+        "index_value": 95.6089
       },
       {
         "date": "2026-10-21",
-        "index_value": 92.8702
+        "index_value": 95.6857
       },
       {
         "date": "2026-10-22",
-        "index_value": 91.3348
+        "index_value": 93.9479
       },
       {
         "date": "2026-10-23",
-        "index_value": 91.1519
+        "index_value": 93.1264
       },
       {
         "date": "2026-10-26",
-        "index_value": 88.5616
+        "index_value": 91.0517
       },
       {
         "date": "2026-10-27",
-        "index_value": 89.3194
+        "index_value": 91.783
       },
       {
         "date": "2026-10-28",
-        "index_value": 89.4817
+        "index_value": 92.524
       },
       {
         "date": "2026-10-29",
-        "index_value": 90.1157
+        "index_value": 90.6779
       },
       {
         "date": "2026-10-30",
-        "index_value": 90.8655
+        "index_value": 89.9825
       },
       {
         "date": "2026-11-02",
-        "index_value": 90.6084
+        "index_value": 90.0973
       },
       {
         "date": "2026-11-03",
-        "index_value": 90.5533
+        "index_value": 88.573
       },
       {
         "date": "2026-11-04",
-        "index_value": 90.5103
+        "index_value": 89.0273
       },
       {
         "date": "2026-11-05",
-        "index_value": 90.9401
+        "index_value": 88.3215
       },
       {
         "date": "2026-11-06",
-        "index_value": 90.5318
+        "index_value": 86.397
       },
       {
         "date": "2026-11-09",
-        "index_value": 90.9186
+        "index_value": 85.5708
       },
       {
         "date": "2026-11-10",
-        "index_value": 90.3539
+        "index_value": 87.7719
       },
       {
         "date": "2026-11-11",
-        "index_value": 90.511
+        "index_value": 87.4405
       },
       {
         "date": "2026-11-12",
-        "index_value": 90.4663
+        "index_value": 87.2161
       },
       {
         "date": "2026-11-13",
-        "index_value": 91.3469
+        "index_value": 87.0958
       },
       {
         "date": "2026-11-16",
-        "index_value": 90.9046
+        "index_value": 87.2049
       },
       {
         "date": "2026-11-17",
-        "index_value": 90.6647
+        "index_value": 86.6678
       },
       {
         "date": "2026-11-18",
-        "index_value": 89.9331
+        "index_value": 85.596
       },
       {
         "date": "2026-11-19",
-        "index_value": 90.5128
+        "index_value": 85.4779
       },
       {
         "date": "2026-11-20",
-        "index_value": 89.4013
+        "index_value": 84.0363
       },
       {
         "date": "2026-11-23",
-        "index_value": 87.1404
+        "index_value": 81.4236
       },
       {
         "date": "2026-11-24",
-        "index_value": 89.5173
+        "index_value": 82.7542
       },
       {
         "date": "2026-11-25",
-        "index_value": 90.1607
+        "index_value": 83.0221
       },
       {
         "date": "2026-11-26",
-        "index_value": 89.7234
+        "index_value": 82.3953
       },
       {
         "date": "2026-11-27",
-        "index_value": 90.1613
+        "index_value": 82.7426
       },
       {
         "date": "2026-11-30",
-        "index_value": 92.2459
+        "index_value": 83.6493
       },
       {
         "date": "2026-12-01",
-        "index_value": 92.4232
+        "index_value": 83.9091
       },
       {
         "date": "2026-12-02",
-        "index_value": 92.4217
+        "index_value": 85.1759
       },
       {
         "date": "2026-12-03",
-        "index_value": 91.81
+        "index_value": 85.8576
+      },
+      {
+        "date": "2026-12-04",
+        "index_value": 82.2649
       }
     ],
     "comparison_basis": "same_window",
     "comparison_window": {
       "start": "2026-10-19",
-      "end": "2026-12-03",
-      "points": 34,
+      "end": "2026-12-04",
+      "points": 35,
       "basis": "intersection_of_live_and_backtest_index_dates"
     },
-    "live_window_return_pct": 0.0295,
-    "backtest_window_return_pct": -2.4527,
-    "live_month_to_date_return_pct": -0.301,
-    "backtest_full_window_return_pct": -8.19
+    "live_window_return_pct": -0.0414,
+    "backtest_window_return_pct": -15.5537,
+    "live_month_to_date_return_pct": -0.2671,
+    "backtest_full_window_return_pct": -17.7351
   },
   "holding_period_distribution": {
     "by_symbol": [
       {
         "symbol": "068270",
         "name": "셀트리온",
-        "days_held": 14
+        "days_held": 15
       },
       {
         "symbol": "145020",
         "name": "휴젤",
-        "days_held": 5
+        "days_held": 6
       },
       {
         "symbol": "008930",
         "name": "한미사이언스",
-        "days_held": 4
+        "days_held": 5
       }
     ],
-    "median_days": 5.0,
-    "max_days": 14,
-    "mean_days": 7.67
+    "median_days": 6.0,
+    "max_days": 15,
+    "mean_days": 8.67
   },
   "market_context": {
     "as_of": "2026-12-04",
@@ -1621,8 +1626,8 @@
     "per_symbol_notes_en": {
       "008930": "[2026-12-04 report] Foreign investors maintain 7-day consecutive buying but market crash impact requires monitoring"
     },
-    "rationale_kr": "[2026-12-06 KIS 분봉 · 전 거래일 종가 대비] KOSPI 미확인 · KOSDAQ 미확인\nS&P 500 -1.47% (2026-12-04 미국 정규장 종가, KIS) · Nasdaq Composite -2.37% (2026-12-04 미국 정규장 종가, KIS) · DJIA -0.77% (2026-12-04 미국 정규장 종가, KIS)\n[2026-12-04 시황] 직전 거래일 종가 대비 — KOSPI -5.02% (2026-12-04T15:30:00+09:00 분봉, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 분봉, KIS) · S&P 500 +0.06% (2026-12-03 미국 정규장 종가, KIS) · Nasdaq Composite +0.34% (2026-12-03 미국 정규장 종가, KIS) · DJIA -0.20% (2026-12-03 미국 정규장 종가, KIS)\nOpenAI 매출 둔화 보도(WSJ, 2026-12-03)와 트럼프 대통령의 젠슨황 CEO 지지 철회 시사로 미국발 AI/반도체 밸류체인 불안이 확산되었습니다.",
-    "rationale_en": "[2026-12-06 KIS minute bars vs previous close] KOSPI unavailable · KOSDAQ unavailable\nS&P 500 -1.47% (2026-12-04 US session close, KIS) · Nasdaq Composite -2.37% (2026-12-04 US session close, KIS) · DJIA -0.77% (2026-12-04 US session close, KIS)\n[2026-12-04 report] Versus previous close — KOSPI -5.02% (2026-12-04T15:30:00+09:00 minute bar, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.06% (2026-12-03 US session close, KIS) · Nasdaq Composite +0.34% (2026-12-03 US session close, KIS) · DJIA -0.20% (2026-12-03 US session close, KIS)\nOpenAI revenue slowdown (WSJ report, 2026-12-03) and Trump's hint of withdrawing support for Jensen Huang have spread uncertainty in the US AI/semiconductor value chain.",
+    "rationale_kr": "[2026-12-07 KIS 분봉 · 전 거래일 종가 대비] KOSPI -0.19% (09:35 KST) · KOSDAQ +0.06% (09:35 KST)\nS&P 500 -1.47% (2026-12-04 미국 정규장 종가, KIS) · Nasdaq Composite -2.37% (2026-12-04 미국 정규장 종가, KIS) · DJIA -0.77% (2026-12-04 미국 정규장 종가, KIS)\n[2026-12-04 시황] 직전 거래일 종가 대비 — KOSPI -5.02% (2026-12-04T15:30:00+09:00 분봉, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 분봉, KIS) · S&P 500 +0.06% (2026-12-03 미국 정규장 종가, KIS) · Nasdaq Composite +0.34% (2026-12-03 미국 정규장 종가, KIS) · DJIA -0.20% (2026-12-03 미국 정규장 종가, KIS)\nOpenAI 매출 둔화 보도(WSJ, 2026-12-03)와 트럼프 대통령의 젠슨황 CEO 지지 철회 시사로 미국발 AI/반도체 밸류체인 불안이 확산되었습니다.",
+    "rationale_en": "[2026-12-07 KIS minute bars vs previous close] KOSPI -0.19% (09:35 KST) · KOSDAQ +0.06% (09:35 KST)\nS&P 500 -1.47% (2026-12-04 US session close, KIS) · Nasdaq Composite -2.37% (2026-12-04 US session close, KIS) · DJIA -0.77% (2026-12-04 US session close, KIS)\n[2026-12-04 report] Versus previous close — KOSPI -5.02% (2026-12-04T15:30:00+09:00 minute bar, KIS) · KOSDAQ -5.92% (2026-12-04T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.06% (2026-12-03 US session close, KIS) · Nasdaq Composite +0.34% (2026-12-03 US session close, KIS) · DJIA -0.20% (2026-12-03 US session close, KIS)\nOpenAI revenue slowdown (WSJ report, 2026-12-03) and Trump's hint of withdrawing support for Jensen Huang have spread uncertainty in the US AI/semiconductor value chain.",
     "input_tokens": 65795,
     "output_tokens": 4659,
     "iterations": 4,
@@ -1701,27 +1706,27 @@
     "news_sources_total": 32,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-06T18:30:49",
+  "generated_at": "2026-12-07T09:36:07",
   "canary": {
-    "as_of": "2026-12-06",
-    "generated_at": "2026-12-06T18:30:23",
+    "as_of": "2026-12-07",
+    "generated_at": "2026-12-07T09:35:25",
     "first_trading_day": "2026-09-14",
-    "live_since": "2026-09-08",
+    "live_since": "2026-09-09",
     "summary": {
       "latest_holdings_count": 1,
-      "today_return_pct": -1.4594,
-      "today_realized_pl_pct": null,
-      "month_return_pct": -0.1723,
+      "today_return_pct": 0.349,
+      "today_realized_pl_pct": 0.0,
+      "month_return_pct": 0.1761,
       "month_realized_pl_pct": null,
       "realized_pl_30d_pct": -0.6356,
-      "cycles_30d": 61,
-      "cycles_held_30d": 60,
+      "cycles_30d": 62,
+      "cycles_held_30d": 61,
       "orders_sent_30d": 0,
       "fills_30d": 1,
       "avg_slippage_bps_30d": 0.0,
       "strategy_version": 2,
-      "month_cash_flow_adjusted_return_pct": -0.1723,
-      "today_cash_flow_adjusted_return_pct": null
+      "month_cash_flow_adjusted_return_pct": 0.1761,
+      "today_cash_flow_adjusted_return_pct": 0.349
     },
     "portfolio_index": [
       {
@@ -2002,6 +2007,11 @@
       {
         "date": "2026-12-04",
         "index_value": 97.0451,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-12-07",
+        "index_value": 97.3838,
         "holdings_count": null
       }
     ],
@@ -2453,6 +2463,14 @@
         "external_cash_flow": false,
         "return_method": "cash_flow_adjusted_daily_return",
         "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-12-07",
+        "return_pct": 0.349,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
       }
     ],
     "monthly_profit_loss": [
@@ -2482,9 +2500,9 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -0.1723,
+        "return_pct": 0.1761,
         "realized_pl_pct": null,
-        "trading_days": 4,
+        "trading_days": 5,
         "external_cash_flow": false,
         "excluded_days": 0
       }
@@ -2493,7 +2511,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": -1.4594
+        "return_pct": -0.2919
       }
     ],
     "per_symbol_returns": [
@@ -2501,8 +2519,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": -1.4594,
-        "total_return_pct": -1.4594,
+        "current_return_pct": -0.2919,
+        "total_return_pct": -0.2919,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
@@ -2550,7 +2568,7 @@
     ],
     "nav_integrity": {
       "threshold_pct": 5.0,
-      "checked_points": 56,
+      "checked_points": 57,
       "suspect_count": 0,
       "status": "ok",
       "suspects": [],
@@ -2565,14 +2583,14 @@
     },
     "decision_stats_30d": {
       "window_days": 30,
-      "cycles": 64,
+      "cycles": 62,
       "trade_reviews": 0,
       "approved": 0,
       "rejected": 0,
       "modified": 0,
       "drift_holds": 0,
       "volatility_skips": 0,
-      "backtest_gate_failed": 63,
+      "backtest_gate_failed": 61,
       "stop_loss_triggered": 0
     },
     "account": "canary",
