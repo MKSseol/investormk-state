@@ -7,19 +7,19 @@
   "live_since": null,
   "summary": {
     "latest_holdings_count": 4,
-    "today_return_pct": -0.0956,
+    "today_return_pct": -0.1743,
     "today_realized_pl_pct": 0.0,
-    "month_return_pct": -0.7286,
+    "month_return_pct": -0.8068,
     "month_realized_pl_pct": -0.1936,
     "realized_pl_30d_pct": null,
-    "cycles_30d": 61,
+    "cycles_30d": 63,
     "cycles_held_30d": 1,
     "orders_sent_30d": 9,
     "fills_30d": 11,
     "avg_slippage_bps_30d": 21.80283980560313,
     "strategy_version": 3,
-    "month_cash_flow_adjusted_return_pct": -0.7286,
-    "today_cash_flow_adjusted_return_pct": -0.0956
+    "month_cash_flow_adjusted_return_pct": -0.8068,
+    "today_cash_flow_adjusted_return_pct": -0.1743
   },
   "strategy": {
     "version": 3,
@@ -264,7 +264,7 @@
     },
     {
       "date": "2026-12-21",
-      "index_value": 99.5299,
+      "index_value": 99.4515,
       "holdings_count": null
     }
   ],
@@ -631,7 +631,7 @@
     },
     {
       "date": "2026-12-21",
-      "return_pct": -0.0956,
+      "return_pct": -0.1743,
       "realized_pl_pct": 0.0,
       "external_cash_flow": false,
       "return_method": "cash_flow_adjusted_daily_return",
@@ -715,7 +715,7 @@
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
       "trading_days": 1,
-      "return_pct": -0.0956,
+      "return_pct": -0.1743,
       "realized_pl_pct": 0.0,
       "excluded_days": 0
     }
@@ -739,7 +739,7 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -0.7286,
+      "return_pct": -0.8068,
       "realized_pl_pct": -0.1936,
       "trading_days": 15,
       "external_cash_flow": false,
@@ -762,17 +762,17 @@
     {
       "symbol": "029460",
       "name": "케이씨",
-      "return_pct": 0.9025
+      "return_pct": 1.9856
     },
     {
       "symbol": "030190",
       "name": "NICE평가정보",
-      "return_pct": 0.0
+      "return_pct": -1.6779
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": -3.6293
+      "return_pct": -3.861
     }
   ],
   "per_symbol_returns": [
@@ -790,18 +790,8 @@
       "symbol": "029460",
       "name": "케이씨",
       "realized_return_pct": null,
-      "current_return_pct": 0.9025,
-      "total_return_pct": 0.9025,
-      "still_held": true,
-      "buy_count": 1,
-      "sell_count": 0
-    },
-    {
-      "symbol": "030190",
-      "name": "NICE평가정보",
-      "realized_return_pct": null,
-      "current_return_pct": 0.0,
-      "total_return_pct": 0.0,
+      "current_return_pct": 1.9856,
+      "total_return_pct": 1.9856,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -835,6 +825,16 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
+    },
+    {
+      "symbol": "030190",
+      "name": "NICE평가정보",
+      "realized_return_pct": null,
+      "current_return_pct": -1.6779,
+      "total_return_pct": -1.6779,
+      "still_held": true,
+      "buy_count": 1,
+      "sell_count": 0
     },
     {
       "symbol": "000250",
@@ -880,8 +880,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": -3.6293,
-      "total_return_pct": -3.6293,
+      "current_return_pct": -3.861,
+      "total_return_pct": -3.861,
       "still_held": true,
       "buy_count": 3,
       "sell_count": 0
@@ -947,7 +947,7 @@
       "name": "NICE평가정보",
       "side": "buy",
       "average_filled_price": 17880,
-      "current_price": 17880,
+      "current_price": 17580,
       "order_date": "20261209",
       "order_time": "094205",
       "cancelled": false
@@ -971,7 +971,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 218500,
-      "current_price": 208000,
+      "current_price": 207500,
       "order_date": "20261209",
       "order_time": "094122",
       "cancelled": false
@@ -983,7 +983,7 @@
       "name": "케이씨",
       "side": "buy",
       "average_filled_price": 55400,
-      "current_price": 55900,
+      "current_price": 56500,
       "order_date": "20261209",
       "order_time": "094051",
       "cancelled": false
@@ -1079,7 +1079,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 208000,
+      "current_price": 207500,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -1091,7 +1091,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 208000,
+      "current_price": 207500,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1254,7 +1254,7 @@
   },
   "decision_stats_30d": {
     "window_days": 30,
-    "cycles": 61,
+    "cycles": 63,
     "trade_reviews": 21,
     "approved": 12,
     "rejected": 39,
@@ -1773,7 +1773,7 @@
     },
     "live_window_return_pct": -0.0859,
     "backtest_window_return_pct": -0.6293,
-    "live_month_to_date_return_pct": -0.7286,
+    "live_month_to_date_return_pct": -0.8068,
     "backtest_full_window_return_pct": -11.7321
   },
   "holding_period_distribution": {
@@ -1804,125 +1804,128 @@
     "mean_days": 13.25
   },
   "market_context": {
-    "as_of": "2026-12-18",
-    "next_trading_day": "2026-12-21",
+    "as_of": "2026-12-21",
+    "next_trading_day": "2026-12-22",
     "recommendation": "trade_normal",
     "macro_sentiment": "neutral",
     "key_themes": [
-      "[2026-12-18 시황] 보유 종목 중 012750, 068270은 외인 연속 순매수, 030190만 3일 연속 매도"
+      "[2026-12-21 시황] 기관 1.3~1.5조원 폭풍 매수로 단기 반등 지탱, 외인 12일 연속 매도와 대립",
+      "[2026-12-21 시황] 보유 4종목 중 3종목 외인 순매수 지속, 068270은 3일 연속 매수"
     ],
     "key_themes_en": [
-      "[2026-12-18 report] Among holdings, 012750 and 068270 show consecutive foreign net buying; 030190 only shows 3-day consecutive selling"
+      "[2026-12-21 report] Institutional buying of 1.3-1.5 trillion won sustains short-term rebound amid 12-day foreign selling streak",
+      "[2026-12-21 report] 3 of 4 holdings show foreign net buying continuation; 068270 records 3-day consecutive buying"
     ],
     "per_symbol_notes": {
-      "029460": "[2026-12-18 시황] 외인 5일 +16K주 순매수이나 당일 매도 1일 — 중립 신호",
-      "030190": "[2026-12-18 시황] 외인 5일 -50K주 순매도, 당일 포함 3일 연속 매도 — 약세 신호 주의"
+      "029460": "[2026-12-21 시황] 외인 5일 순매수 +7.9K주, 기관 5일 순매수 +48K주 동반, 외인 1일 연속 매수",
+      "030190": "[2026-12-21 시황] 외인 5일 순매도 -29.9K주 유일 약점, 기관은 5일 순매수 +36.8K주로 보강, 외인 1일 연속 매수 신호",
+      "068270": "[2026-12-21 시황] 외인 5일 순매수 +120K주 최대 규모, 3일 연속 매수 지속, 기관은 순매도 중이나 외인 강세 우위"
     },
     "per_symbol_notes_en": {
-      "029460": "[2026-12-18 report] Foreign investors +16K shares 5-day net buying but 1-day selling on the day — neutral signal",
-      "030190": "[2026-12-18 report] Foreign investors -50K shares 5-day net selling, 3-day consecutive selling including today — caution on weakness signal"
+      "029460": "[2026-12-21 report] Foreign net buying +7.9K shares over 5 days; institutions net buying +48K shares in tandem; 1-day consecutive foreign buying signal",
+      "030190": "[2026-12-21 report] Foreign net selling -29.9K shares over 5 days (sole weakness); institutions net buying +36.8K shares for support; 1-day consecutive foreign buying signal",
+      "068270": "[2026-12-21 report] Foreign net buying +120K shares over 5 days (largest scale); 3-day consecutive buying sustained; institutions net selling but foreign strength dominates"
     },
-    "rationale_kr": "[2026-12-21 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.57% (12:00 KST) · KOSDAQ +1.53% (12:00 KST)\nS&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n[2026-12-18 시황] 직전 거래일 종가 대비 — KOSPI -0.06% (2026-12-18T15:30:00+09:00 분봉, KIS) · KOSDAQ +0.46% (2026-12-18T15:30:00+09:00 분봉, KIS) · S&P 500 +3.19% (2026-12-17 미국 정규장 종가, KIS) · Nasdaq Composite +4.14% (2026-12-17 미국 정규장 종가, KIS) · DJIA +2.21% (2026-12-17 미국 정규장 종가, KIS)\n외인 수급은 보유 종목 중 3개(012750, 029460, 068270)에서 순매수 우위이고, 030190만 3일 연속 매도 중입니다. 60일 장기 약세는 중기 상승 추세에 의해 상쇄 중이므로, 다음 거래일 정상 매매 진행을 권고합니다.",
-    "rationale_en": "[2026-12-21 KIS minute bars vs previous close] KOSPI +1.57% (12:00 KST) · KOSDAQ +1.53% (12:00 KST)\nS&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\n[2026-12-18 report] Versus previous close — KOSPI -0.06% (2026-12-18T15:30:00+09:00 minute bar, KIS) · KOSDAQ +0.46% (2026-12-18T15:30:00+09:00 minute bar, KIS) · S&P 500 +3.19% (2026-12-17 US session close, KIS) · Nasdaq Composite +4.14% (2026-12-17 US session close, KIS) · DJIA +2.21% (2026-12-17 US session close, KIS)\nForeign investor flows favor net buying in 3 of 4 holdings (012750, 029460, 068270), with only 030190 showing 3-day consecutive selling. The 60-day long-term weakness is being offset by medium-term uptrend, so normal trading is recommended for the next session.",
-    "input_tokens": 50628,
-    "output_tokens": 5423,
-    "iterations": 3,
-    "generated_at": "2026-12-18T16:32:54",
+    "rationale_kr": "[2026-12-21 KIS 분봉 · 전 거래일 종가 대비] KOSPI +2.72% (15:30 KST) · KOSDAQ +1.64% (15:30 KST)\nS&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n[2026-12-21 시황] 직전 거래일 종가 대비 — KOSPI +2.72% (2026-12-21T15:30:00+09:00 분봉, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 분봉, KIS) · S&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n기술적 지표는 긍정적입니다. 현재 기관 매수 모멘텀이 유효한 상황이므로 다음 거래일 정상 매수를 진행하되, 외인 매도 전환 시 빠른 대응이 필요합니다.",
+    "rationale_en": "[2026-12-21 KIS minute bars vs previous close] KOSPI +2.72% (15:30 KST) · KOSDAQ +1.64% (15:30 KST)\nS&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\n[2026-12-21 report] Versus previous close — KOSPI +2.72% (2026-12-21T15:30:00+09:00 minute bar, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 minute bar, KIS) · S&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\nTechnical indicators are positive. Institutional buying of 1.3-1.5 trillion won on 2026-12-21 sustains the market, with semiconductors and auto stocks leading. Current institutional buying momentum is valid for normal buying next session, but rapid response is needed if foreign selling reverses.",
+    "input_tokens": 25629,
+    "output_tokens": 4360,
+    "iterations": 2,
+    "generated_at": "2026-12-21T16:34:49",
     "status": "ok",
     "tools_summary": {
-      "count": 6,
+      "count": 4,
       "names": [
-        "fetch_article_body",
         "read_market_indicators",
         "search_news"
       ]
     },
     "news_sources": [
       {
-        "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 - 연합뉴스",
+        "title": "[속보] 코스피, 2.7% 급등한 5,290 마감…코스닥 1.6%↑ - 연합뉴스",
         "source": "연합뉴스",
-        "published": "2026-12-18T15:37:08+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5"
+        "published": "2026-12-21T15:33:47+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeG93TmtwTHlweXFNZEY5TldpNUNHRDZ5VFdmMmJqY1praFJMUERadTRoRW5qbDBiNFA5UkJ5R2RMMFU3SHR2emt3QnhJcTB5bVdldnNNdm5ibkXSAWBBVV95cUxNeVc4dE5sbmRPd0U5WE1yZXpaQmp2UWZMeWxPNlpLMExKc1hMdVpKS2oxVGs0NlFfZDhQUTFtSlZtbHlBWWx3b3huckdlaFFJRUtRNjg3anljMEw4bG5Jci0?oc=5"
       },
       {
-        "title": "코스피, 0.16% 하락한 5,145.57에 출발…코스닥은 소폭 상승 - 연합뉴스TV",
+        "title": "코스피, 2.72% 오른 5,290.34 마감…코스닥도 1%대 상승 - 연합뉴스TV",
         "source": "연합뉴스TV",
-        "published": "2026-12-18T09:14:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UzZUY01TSmlwZTF5cEJzRHo2c3BaV0VmaGRmZXZLRTNQZXhoUjZQUU01c3hxa3RQWWYxeFQtTjZxUS1haWJxT0V0V3MyUVgweE1uQnktRldKSE4tWXdNaWZjYTFVcU0?oc=5"
+        "published": "2026-12-21T15:37:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5WlJlSXdDdDZ3MXBEMi1NVnZFaUVoT1JDYk85S05QZjRsLWhTbGo1TFgyU2hNU2NrYXpHOEM3VDd0Y25fSkdBYS1QUGRKbjlPcUxub3RVTERGcWs5YkE1YlFQaDJ5YnM?oc=5"
       },
       {
-        "title": "외국인 6000억 팔아치웠는데 코스피 5160선 버텼다 - 뉴스핌",
+        "title": "[증시 레이더] 코스피, 반도체·자동차주 강세에 2.72% 급등…5,290선 회복 - 포커스온경제",
+        "source": "포커스온경제",
+        "published": "2026-12-21T15:50:39+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZmxUajZpSFVsb3dEVzFLNWVrdWRqSVR3OHdfaEc4OXFUaUJZWEc0eDdpVV9tQjU2M1ZsVTQ4eHBfZVZVZkFxUWM3NENjQy1QZWpBZDZkc3ZVU3pSQlFF?oc=5"
+      },
+      {
+        "title": "[마감시황] 코스피, 기관 1.3조원 '사자'에 2.72% 상승…5290선 회복 - 뉴스핌",
         "source": "뉴스핌",
-        "published": "2026-12-18T14:22:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GaUNqMkhUVnk2dWJlQnRFdkZjaE96X3o4akttVUxIZTBqV1ZmbkN0bXlSTmtvWWpZTnYtN1BuTlJNMmFtWjBWc09RWWtKdnFQR1V3WXotdnBqRkd5?oc=5"
+        "published": "2026-12-21T16:07:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iUXQ0OC05Z0d3UFVWa2JvY0U2RWhVVTNPemI2T0RoWHhOMjBBQVBOaWVheWRuTW5hRFQxMHZLRW1paFdURWVLb004YWs0WWZoWGtSZVVibmZ4LTJC?oc=5"
       },
       {
-        "title": "[코스피] 3.18p(0.06%) 내린 5,150.48(장종료) - 연합뉴스",
+        "title": "12/21(월), 장마감 브리핑 - 네이버 프리미엄콘텐츠",
+        "source": "네이버 프리미엄콘텐츠",
+        "published": "2026-12-21T15:40:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04RXYzTHJ1QWFwOHVHYnV5ZjFoYXBDWHRDUkRwYjQ2WkkzcEJ4ODkxVjNWUmNFcnF1ZFpOcUhWSWFuSTBKalotYnE5TzBBSndsN2tNU1ZfRm56WkVmQWE0aEJNSHVhYzJnaXo5bk14MExmZXoxNzRZZ0JDZFBlUQ?oc=5"
+      },
+      {
+        "title": "외국인이 판 코스피, 개인·자사주가 받아냈다[2026 증시 결산] - 에너지경제신문",
+        "source": "에너지경제신문",
+        "published": "2026-12-21T09:29:54+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tcmJDWXhYYnM0VnZ4ZDVaNFdtbm9seGV6M1dUQ3E1VnRxSnhGdm00Zk4waXB4S0xYV2dtZGFpS2VERTJTZmlUcXVOYWpTblZHc3lYR0g4RFg3Wm8?oc=5"
+      },
+      {
+        "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약 - 연합뉴스",
         "source": "연합뉴스",
-        "published": "2026-12-18T15:32:46+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95bDFYNXJLUEktejFiQ1ZoTXJvNjRSblhmOWFJVnpWekpQRldHYm84cTVyMF83QkNmNlVyVEFXQlNyQmt5QmM2N21VU0hjRGh3XzVBa01QWjhFT28?oc=5"
+        "published": "2026-12-21T11:26:05+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMGxkSXhrTEttcXp1d1dsam01ZGdteWVHM3p6RWo4bnZwZWpKYWdIZzdOeGJVVTRNb0h0d1p3aDU1bEJGeE9taXF6eWJLVHV5SmdlYXV5MW1jNHPSAWBBVV95cUxOcElGZGZVREV2N3NGcDdROFNlN0owUjdRWVZ1Ry1sUlJhQlZXQjJISkRVbGFiQl9NZEM2T21za2cyZ3ltVldIRFNaMVotQVJUTjh0R2tSRzZLWURuOEp3UUc?oc=5"
       },
       {
-        "title": "[오전 증시] 2026.12.18｜뉴욕 급등에도 메모리주 보합권, 코스닥 상대 강세 - https://www.standingout.kr/",
+        "title": "[오전 증시] 2026.12.21｜코스피 5,220선 회복…현대오토에버 16%대 급등 - https://www.standingout.kr/",
         "source": "https://www.standingout.kr/",
-        "published": "2026-12-18T12:10:19+09:00",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdmNnQllNb0V1TXZXUFlvTmVLNko2Ylc2dTB4QUxUa3haN3BnMV9MZXBtV2U3TTF4dExhX1BvWXZlVTktUUpyQjRWYkV1QWZtZm1DbGE5ZXF4blBtcG9NTkhqaWs0Z1dlTDNz?oc=5"
+        "published": "2026-12-21T12:35:49+09:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nd1JLdi1WTGJ5MVJHSWY5bE00dG1fSUZoNHo4d1AxZEh5QjNsYVFDejRwUEFBY2tNUHJWcDd2S2dESEpfSHhNaGNJeTN6LUZMUmE4YUcwREhJRmhTVmdpalRzOFRBRS1kUGNN?oc=5"
       },
       {
-        "title": "Samsung Securities ranks first with a major deal …Mixed fortunes in IPO underwriting competition - 뉴스웍스",
-        "source": "뉴스웍스",
-        "published": "2026-12-18T10:34:59+09:00",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EWEg1X1hFcWRVX2g2UEoydU0xeE5GVlRKVVBzUXRicTBRdnRWV000ajdoUGw1MWk2SHZNcEJTczdPdnJSZk1qYWJ2a3hNdkVnVHZMMHdiWFNjQnFzLW9uMFk4SEVpSXEwaVQ3SA?oc=5"
+        "title": "[KFT 모닝 브리프] 2026.12.21 — 오늘 꼭 알아야 할 국내외 경제뉴스 - 한국금융신문",
+        "source": "한국금융신문",
+        "published": "2026-12-21T07:28:23+09:00",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdldVS1k0UnNwRDVtNWdiYjNVaVlJX0g3aHdMcDBJQ0Y1OXhGUDRtY1ZoV0RtUVpVc05Na3BGbWVHRlUzenZqcWdwOHp2LV9veGhpX05MWDFqLTlTSXdiMDYwRGMxS1ZMYkM0NGtzWUh5eDJLckF6VGxVZ2I?oc=5"
       },
       {
-        "title": "[개장시황] 코스피, 美 증시 급등에도 외국인 매도세에 약세 - 뉴스핌",
-        "source": "뉴스핌",
-        "published": "2026-12-18T09:34:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZQ3FpbkVlemJfVmlvNzBZNEoxdW5OY2pRMzh6aFdzYUlTNDFMVzd3RjRBdDg5cjZNX0V2aFQyYllVdy1wZl9XMHpiMWhVN05sVURReWl5NGVSVnJ5?oc=5"
-      },
-      {
-        "title": "코스피 장중 강보합 5,100대…코스닥 1% 안팎 상승 - 연합뉴스",
-        "source": "연합뉴스",
-        "published": "2026-12-18T11:09:21+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHcU0tdTRxNndRZlVDVjFpYUpBQ05kdFdRdXJscWc0RE9BOUtGamVnMHpNZFg5S3ZFMmdHZ3hNQjJCdnhVc3ZUVmFRZXRURzMzT1BsLXBzb051UG_SAWBBVV95cUxPdDBuZGcyUDRfdW1KTG9FWERSSXVQdk51S3FxY1Z5Mi1GSnlJVW9iYXZrcEZSRXBOYzBOVWk0Z0ptcDRPVUJHQTBUTWNUcURXX3RsSVhnQVNQMFFjVGtkd3E?oc=5"
-      },
-      {
-        "title": "[모닝 리포트] \"美 반도체 랠리…코스피 상승 출발 전망\" - 뉴스핌",
-        "source": "뉴스핌",
-        "published": "2026-12-18T08:27:00+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MTA2OEtNaE95M1RWYU1IQnZxZWtRT2dhNndTcE9MbnVjN1IwUmw1NlhlNlFXNmpFZVh0ZlJqN0trMTJ2UndHa05aQUhMZjhuWV9maGxodGRfY2hE?oc=5"
-      },
-      {
-        "title": "코스피, 0.2% 하락 출발 후 보합권서 등락 - 연합뉴스",
-        "source": "연합뉴스",
-        "published": "2026-12-18T09:05:36+09:00",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52cTN3andici1iZGRvZ1pkZExBVHZPNVU1UWRNLWtma05OdmZ5QkEzTDctM3NmdDJFX3RDYWFIYVpaNUFCeDdpWjBjcXVWSkQ3YTJqaVRMa2FpUWPSAWBBVV95cUxOa2w4c1M2Tm5uTDJvV0NWbFZzMHFXTWxxOUo2bmZOd1hhWXNxVUhfaEM5VDNqRS1WOWNxQkJ5WGNzUldoR3BzSXk1dHcwNkhDN2Q5cUlmSjJTSDU2NzhCRlU?oc=5"
+        "title": "코스피, 1.21% 상승한 5,212.94 출발…코스닥도 1%대 상승 - 연합뉴스TV",
+        "source": "연합뉴스TV",
+        "published": "2026-12-21T09:12:00+09:00",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITEJpSlcybFUxRjA1VjI1OHZxUWRTZ2NadURCem5FZ24xMW9qUG95bkg0bDQ5TkZsbXIwOFktQUxiUnZ2NGkyVGpCWWlHNEZmM1Z3UVdXUWYwREpvdVJJZGRaOXRZd2M?oc=5"
       }
     ],
-    "news_sources_total": 29,
+    "news_sources_total": 20,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-21T12:00:58",
+  "generated_at": "2026-12-21T16:35:45",
   "canary": {
     "as_of": "2026-12-21",
-    "generated_at": "2026-12-21T12:00:26",
+    "generated_at": "2026-12-21T16:35:08",
     "first_trading_day": "2026-09-29",
     "live_since": "2026-09-23",
     "summary": {
       "latest_holdings_count": 1,
-      "today_return_pct": -0.0103,
+      "today_return_pct": -0.1646,
       "today_realized_pl_pct": 0.0,
-      "month_return_pct": 0.5103,
+      "month_return_pct": 0.3552,
       "month_realized_pl_pct": null,
       "realized_pl_30d_pct": 0.0,
-      "cycles_30d": 62,
-      "cycles_held_30d": 61,
+      "cycles_30d": 64,
+      "cycles_held_30d": 63,
       "orders_sent_30d": 0,
       "fills_30d": 0,
       "avg_slippage_bps_30d": 0.0,
       "strategy_version": 2,
-      "month_cash_flow_adjusted_return_pct": 0.5103,
-      "today_cash_flow_adjusted_return_pct": -0.0103
+      "month_cash_flow_adjusted_return_pct": 0.3552,
+      "today_cash_flow_adjusted_return_pct": -0.1646
     },
     "portfolio_index": [
       {
@@ -2212,7 +2215,7 @@
       },
       {
         "date": "2026-12-21",
-        "index_value": 97.9466,
+        "index_value": 97.7955,
         "holdings_count": null
       }
     ],
@@ -2675,7 +2678,7 @@
       },
       {
         "date": "2026-12-21",
-        "return_pct": -0.0103,
+        "return_pct": -0.1646,
         "realized_pl_pct": 0.0,
         "external_cash_flow": false,
         "return_method": "cash_flow_adjusted_daily_return",
@@ -2709,7 +2712,7 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 0.5103,
+        "return_pct": 0.3552,
         "realized_pl_pct": null,
         "trading_days": 15,
         "external_cash_flow": false,
@@ -2720,7 +2723,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": 4.3783
+        "return_pct": 2.627
       }
     ],
     "per_symbol_returns": [
@@ -2728,8 +2731,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": 4.3783,
-        "total_return_pct": 4.3783,
+        "current_return_pct": 2.627,
+        "total_return_pct": 2.627,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
@@ -2792,14 +2795,14 @@
     },
     "decision_stats_30d": {
       "window_days": 30,
-      "cycles": 62,
+      "cycles": 64,
       "trade_reviews": 0,
       "approved": 0,
       "rejected": 0,
       "modified": 0,
       "drift_holds": 0,
       "volatility_skips": 0,
-      "backtest_gate_failed": 61,
+      "backtest_gate_failed": 63,
       "stop_loss_triggered": 0
     },
     "account": "canary",
