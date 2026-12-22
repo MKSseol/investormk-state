@@ -775,17 +775,17 @@
     {
       "symbol": "029460",
       "name": "케이씨",
-      "return_pct": 1.6245
+      "return_pct": 0.361
     },
     {
       "symbol": "030190",
       "name": "NICE평가정보",
-      "return_pct": -1.8456
+      "return_pct": -0.4474
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": -3.2819
+      "return_pct": -1.7761
     }
   ],
   "per_symbol_returns": [
@@ -803,8 +803,8 @@
       "symbol": "029460",
       "name": "케이씨",
       "realized_return_pct": null,
-      "current_return_pct": 1.6245,
-      "total_return_pct": 1.6245,
+      "current_return_pct": 0.361,
+      "total_return_pct": 0.361,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -818,6 +818,16 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
+    },
+    {
+      "symbol": "030190",
+      "name": "NICE평가정보",
+      "realized_return_pct": null,
+      "current_return_pct": -0.4474,
+      "total_return_pct": -0.4474,
+      "still_held": true,
+      "buy_count": 1,
+      "sell_count": 0
     },
     {
       "symbol": "033780",
@@ -840,13 +850,13 @@
       "sell_count": 1
     },
     {
-      "symbol": "030190",
-      "name": "NICE평가정보",
+      "symbol": "068270",
+      "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": -1.8456,
-      "total_return_pct": -1.8456,
+      "current_return_pct": -1.7761,
+      "total_return_pct": -1.7761,
       "still_held": true,
-      "buy_count": 1,
+      "buy_count": 3,
       "sell_count": 0
     },
     {
@@ -878,16 +888,6 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
-    },
-    {
-      "symbol": "068270",
-      "name": "셀트리온",
-      "realized_return_pct": null,
-      "current_return_pct": -3.2819,
-      "total_return_pct": -3.2819,
-      "still_held": true,
-      "buy_count": 3,
-      "sell_count": 0
     },
     {
       "symbol": "011200",
@@ -960,7 +960,7 @@
       "name": "NICE평가정보",
       "side": "buy",
       "average_filled_price": 17880,
-      "current_price": 17550,
+      "current_price": 17800,
       "order_date": "20261209",
       "order_time": "094205",
       "cancelled": false
@@ -984,7 +984,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 218500,
-      "current_price": 208750,
+      "current_price": 212000,
       "order_date": "20261209",
       "order_time": "094122",
       "cancelled": false
@@ -996,7 +996,7 @@
       "name": "케이씨",
       "side": "buy",
       "average_filled_price": 55400,
-      "current_price": 56300,
+      "current_price": 55600,
       "order_date": "20261209",
       "order_time": "094051",
       "cancelled": false
@@ -1092,7 +1092,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 208750,
+      "current_price": 212000,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -1104,7 +1104,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 208750,
+      "current_price": 212000,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1839,8 +1839,8 @@
       "030190": "[2026-12-21 report] Foreign net selling -29.9K shares over 5 days (sole weakness); institutions net buying +36.8K shares for support; 1-day consecutive foreign buying signal",
       "068270": "[2026-12-21 report] Foreign net buying +120K shares over 5 days (largest scale); 3-day consecutive buying sustained; institutions net selling but foreign strength dominates"
     },
-    "rationale_kr": "[2026-12-22 KIS 분봉 · 전 거래일 종가 대비] KOSPI -1.03% (09:36 KST) · KOSDAQ -1.24% (09:36 KST)\nS&P 500 +0.66% (2026-12-21 미국 정규장 종가, KIS) · Nasdaq Composite +0.52% (2026-12-21 미국 정규장 종가, KIS) · DJIA +0.45% (2026-12-21 미국 정규장 종가, KIS)\n[2026-12-21 시황] 직전 거래일 종가 대비 — KOSPI +2.72% (2026-12-21T15:30:00+09:00 분봉, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 분봉, KIS) · S&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n기술적 지표는 긍정적입니다. 현재 기관 매수 모멘텀이 유효한 상황이므로 다음 거래일 정상 매수를 진행하되, 외인 매도 전환 시 빠른 대응이 필요합니다.",
-    "rationale_en": "[2026-12-22 KIS minute bars vs previous close] KOSPI -1.03% (09:36 KST) · KOSDAQ -1.24% (09:36 KST)\nS&P 500 +0.66% (2026-12-21 US session close, KIS) · Nasdaq Composite +0.52% (2026-12-21 US session close, KIS) · DJIA +0.45% (2026-12-21 US session close, KIS)\n[2026-12-21 report] Versus previous close — KOSPI +2.72% (2026-12-21T15:30:00+09:00 minute bar, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 minute bar, KIS) · S&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\nTechnical indicators are positive. Institutional buying of 1.3-1.5 trillion won on 2026-12-21 sustains the market, with semiconductors and auto stocks leading. Current institutional buying momentum is valid for normal buying next session, but rapid response is needed if foreign selling reverses.",
+    "rationale_kr": "[2026-12-22 KIS 분봉 · 전 거래일 종가 대비] KOSPI -1.69% (12:00 KST) · KOSDAQ -1.45% (12:00 KST)\nS&P 500 +0.66% (2026-12-21 미국 정규장 종가, KIS) · Nasdaq Composite +0.52% (2026-12-21 미국 정규장 종가, KIS) · DJIA +0.45% (2026-12-21 미국 정규장 종가, KIS)\n[2026-12-21 시황] 직전 거래일 종가 대비 — KOSPI +2.72% (2026-12-21T15:30:00+09:00 분봉, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 분봉, KIS) · S&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n기술적 지표는 긍정적입니다. 현재 기관 매수 모멘텀이 유효한 상황이므로 다음 거래일 정상 매수를 진행하되, 외인 매도 전환 시 빠른 대응이 필요합니다.",
+    "rationale_en": "[2026-12-22 KIS minute bars vs previous close] KOSPI -1.69% (12:00 KST) · KOSDAQ -1.45% (12:00 KST)\nS&P 500 +0.66% (2026-12-21 US session close, KIS) · Nasdaq Composite +0.52% (2026-12-21 US session close, KIS) · DJIA +0.45% (2026-12-21 US session close, KIS)\n[2026-12-21 report] Versus previous close — KOSPI +2.72% (2026-12-21T15:30:00+09:00 minute bar, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 minute bar, KIS) · S&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\nTechnical indicators are positive. Institutional buying of 1.3-1.5 trillion won on 2026-12-21 sustains the market, with semiconductors and auto stocks leading. Current institutional buying momentum is valid for normal buying next session, but rapid response is needed if foreign selling reverses.",
     "input_tokens": 25629,
     "output_tokens": 4360,
     "iterations": 2,
@@ -1918,10 +1918,10 @@
     "news_sources_total": 20,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-22T09:36:45",
+  "generated_at": "2026-12-22T12:01:23",
   "canary": {
     "as_of": "2026-12-22",
-    "generated_at": "2026-12-22T09:35:48",
+    "generated_at": "2026-12-22T12:00:28",
     "first_trading_day": "2026-09-29",
     "live_since": "2026-09-29",
     "summary": {
@@ -2749,7 +2749,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": 2.4518
+        "return_pct": 3.9113
       }
     ],
     "per_symbol_returns": [
@@ -2757,8 +2757,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": 2.4518,
-        "total_return_pct": 2.4518,
+        "current_return_pct": 3.9113,
+        "total_return_pct": 3.9113,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
