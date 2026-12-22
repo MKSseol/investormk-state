@@ -1,25 +1,25 @@
 {
   "schema_version": 7,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "window_days": 90,
   "trading_mode": "paper",
   "first_trading_day": "2026-10-19",
   "live_since": null,
   "summary": {
     "latest_holdings_count": 4,
-    "today_return_pct": -0.1743,
+    "today_return_pct": 0.0904,
     "today_realized_pl_pct": 0.0,
-    "month_return_pct": -0.8068,
+    "month_return_pct": -0.7171,
     "month_realized_pl_pct": -0.1936,
     "realized_pl_30d_pct": null,
-    "cycles_30d": 63,
+    "cycles_30d": 64,
     "cycles_held_30d": 1,
     "orders_sent_30d": 9,
     "fills_30d": 11,
     "avg_slippage_bps_30d": 21.80283980560313,
     "strategy_version": 3,
-    "month_cash_flow_adjusted_return_pct": -0.8068,
-    "today_cash_flow_adjusted_return_pct": -0.1743
+    "month_cash_flow_adjusted_return_pct": -0.7171,
+    "today_cash_flow_adjusted_return_pct": 0.0904
   },
   "strategy": {
     "version": 3,
@@ -265,6 +265,11 @@
     {
       "date": "2026-12-21",
       "index_value": 99.4515,
+      "holdings_count": null
+    },
+    {
+      "date": "2026-12-22",
+      "index_value": 99.5414,
       "holdings_count": null
     }
   ],
@@ -636,6 +641,14 @@
       "external_cash_flow": false,
       "return_method": "cash_flow_adjusted_daily_return",
       "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+    },
+    {
+      "date": "2026-12-22",
+      "return_pct": 0.0904,
+      "realized_pl_pct": 0.0,
+      "external_cash_flow": false,
+      "return_method": "cash_flow_adjusted_daily_return",
+      "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
     }
   ],
   "weekly_profit_loss": [
@@ -714,8 +727,8 @@
     {
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
-      "trading_days": 1,
-      "return_pct": -0.1743,
+      "trading_days": 2,
+      "return_pct": -0.0841,
       "realized_pl_pct": 0.0,
       "excluded_days": 0
     }
@@ -739,9 +752,9 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -0.8068,
+      "return_pct": -0.7171,
       "realized_pl_pct": -0.1936,
-      "trading_days": 15,
+      "trading_days": 16,
       "external_cash_flow": false,
       "excluded_days": 0
     }
@@ -757,22 +770,22 @@
     {
       "symbol": "012750",
       "name": "에스원",
-      "return_pct": -8.9744
+      "return_pct": -9.8901
     },
     {
       "symbol": "029460",
       "name": "케이씨",
-      "return_pct": 1.9856
+      "return_pct": 1.6245
     },
     {
       "symbol": "030190",
       "name": "NICE평가정보",
-      "return_pct": -1.6779
+      "return_pct": -1.8456
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": -3.861
+      "return_pct": -3.2819
     }
   ],
   "per_symbol_returns": [
@@ -780,8 +793,8 @@
       "symbol": "012750",
       "name": "에스원",
       "realized_return_pct": 5.4214,
-      "current_return_pct": -8.9744,
-      "total_return_pct": 3.5098,
+      "current_return_pct": -9.8901,
+      "total_return_pct": 3.3839,
       "still_held": true,
       "buy_count": 8,
       "sell_count": 2
@@ -790,8 +803,8 @@
       "symbol": "029460",
       "name": "케이씨",
       "realized_return_pct": null,
-      "current_return_pct": 1.9856,
-      "total_return_pct": 1.9856,
+      "current_return_pct": 1.6245,
+      "total_return_pct": 1.6245,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -830,8 +843,8 @@
       "symbol": "030190",
       "name": "NICE평가정보",
       "realized_return_pct": null,
-      "current_return_pct": -1.6779,
-      "total_return_pct": -1.6779,
+      "current_return_pct": -1.8456,
+      "total_return_pct": -1.8456,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -867,6 +880,16 @@
       "sell_count": 1
     },
     {
+      "symbol": "068270",
+      "name": "셀트리온",
+      "realized_return_pct": null,
+      "current_return_pct": -3.2819,
+      "total_return_pct": -3.2819,
+      "still_held": true,
+      "buy_count": 3,
+      "sell_count": 0
+    },
+    {
       "symbol": "011200",
       "name": "HMM",
       "realized_return_pct": -3.3401,
@@ -875,16 +898,6 @@
       "still_held": false,
       "buy_count": 1,
       "sell_count": 1
-    },
-    {
-      "symbol": "068270",
-      "name": "셀트리온",
-      "realized_return_pct": null,
-      "current_return_pct": -3.861,
-      "total_return_pct": -3.861,
-      "still_held": true,
-      "buy_count": 3,
-      "sell_count": 0
     },
     {
       "symbol": "251970",
@@ -947,7 +960,7 @@
       "name": "NICE평가정보",
       "side": "buy",
       "average_filled_price": 17880,
-      "current_price": 17580,
+      "current_price": 17550,
       "order_date": "20261209",
       "order_time": "094205",
       "cancelled": false
@@ -971,7 +984,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 218500,
-      "current_price": 207500,
+      "current_price": 208750,
       "order_date": "20261209",
       "order_time": "094122",
       "cancelled": false
@@ -983,7 +996,7 @@
       "name": "케이씨",
       "side": "buy",
       "average_filled_price": 55400,
-      "current_price": 56500,
+      "current_price": 56300,
       "order_date": "20261209",
       "order_time": "094051",
       "cancelled": false
@@ -995,7 +1008,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 109200,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261208",
       "order_time": "094830",
       "cancelled": false
@@ -1067,7 +1080,7 @@
       "name": "에스원",
       "side": "sell",
       "average_filled_price": 106400,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261120",
       "order_time": "093220",
       "cancelled": false
@@ -1079,7 +1092,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 207500,
+      "current_price": 208750,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -1091,7 +1104,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 207500,
+      "current_price": 208750,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1103,7 +1116,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 100000,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261113",
       "order_time": "093713",
       "cancelled": false
@@ -1115,7 +1128,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 99000,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261112",
       "order_time": "094220",
       "cancelled": false
@@ -1127,7 +1140,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 98500,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261111",
       "order_time": "095851",
       "cancelled": false
@@ -1163,7 +1176,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 98200,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261103",
       "order_time": "123408",
       "cancelled": false
@@ -1175,7 +1188,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 97200,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261102",
       "order_time": "093341",
       "cancelled": false
@@ -1187,7 +1200,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 97000,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261030",
       "order_time": "093626",
       "cancelled": false
@@ -1211,23 +1224,23 @@
       "name": "에스원",
       "side": "sell",
       "average_filled_price": 94200,
-      "current_price": 99400,
+      "current_price": 98400,
       "order_date": "20261027",
       "order_time": "093417",
       "cancelled": false
     }
   ],
   "llm_usage_30d": {
-    "input_tokens": 1606849,
-    "output_tokens": 74663,
-    "calls": 43,
-    "cost_usd_estimate": 1.9802,
+    "input_tokens": 1650178,
+    "output_tokens": 76435,
+    "calls": 44,
+    "cost_usd_estimate": 2.0324,
     "by_event": {
       "reflection": {
-        "calls": 21,
-        "input_tokens": 1323129,
-        "output_tokens": 40630,
-        "cost_usd": 1.5263
+        "calls": 22,
+        "input_tokens": 1366458,
+        "output_tokens": 42402,
+        "cost_usd": 1.5785
       },
       "trade_review": {
         "calls": 21,
@@ -1245,7 +1258,7 @@
   },
   "nav_integrity": {
     "threshold_pct": 5.0,
-    "checked_points": 46,
+    "checked_points": 47,
     "suspect_count": 0,
     "status": "ok",
     "suspects": [],
@@ -1254,7 +1267,7 @@
   },
   "decision_stats_30d": {
     "window_days": 30,
-    "cycles": 63,
+    "cycles": 64,
     "trade_reviews": 21,
     "approved": 12,
     "rejected": 39,
@@ -1773,7 +1786,7 @@
     },
     "live_window_return_pct": -0.0859,
     "backtest_window_return_pct": -0.6293,
-    "live_month_to_date_return_pct": -0.8068,
+    "live_month_to_date_return_pct": -0.7171,
     "backtest_full_window_return_pct": -11.7321
   },
   "holding_period_distribution": {
@@ -1781,27 +1794,27 @@
       {
         "symbol": "068270",
         "name": "셀트리온",
-        "days_held": 25
+        "days_held": 26
       },
       {
         "symbol": "012750",
         "name": "에스원",
-        "days_held": 10
+        "days_held": 11
       },
       {
         "symbol": "029460",
         "name": "케이씨",
-        "days_held": 9
+        "days_held": 10
       },
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "days_held": 9
+        "days_held": 10
       }
     ],
-    "median_days": 9.5,
-    "max_days": 25,
-    "mean_days": 13.25
+    "median_days": 10.5,
+    "max_days": 26,
+    "mean_days": 14.25
   },
   "market_context": {
     "as_of": "2026-12-21",
@@ -1826,8 +1839,8 @@
       "030190": "[2026-12-21 report] Foreign net selling -29.9K shares over 5 days (sole weakness); institutions net buying +36.8K shares for support; 1-day consecutive foreign buying signal",
       "068270": "[2026-12-21 report] Foreign net buying +120K shares over 5 days (largest scale); 3-day consecutive buying sustained; institutions net selling but foreign strength dominates"
     },
-    "rationale_kr": "[2026-12-21 KIS 분봉 · 전 거래일 종가 대비] KOSPI +2.72% (15:30 KST) · KOSDAQ +1.64% (15:30 KST)\nS&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n[2026-12-21 시황] 직전 거래일 종가 대비 — KOSPI +2.72% (2026-12-21T15:30:00+09:00 분봉, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 분봉, KIS) · S&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n기술적 지표는 긍정적입니다. 현재 기관 매수 모멘텀이 유효한 상황이므로 다음 거래일 정상 매수를 진행하되, 외인 매도 전환 시 빠른 대응이 필요합니다.",
-    "rationale_en": "[2026-12-21 KIS minute bars vs previous close] KOSPI +2.72% (15:30 KST) · KOSDAQ +1.64% (15:30 KST)\nS&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\n[2026-12-21 report] Versus previous close — KOSPI +2.72% (2026-12-21T15:30:00+09:00 minute bar, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 minute bar, KIS) · S&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\nTechnical indicators are positive. Institutional buying of 1.3-1.5 trillion won on 2026-12-21 sustains the market, with semiconductors and auto stocks leading. Current institutional buying momentum is valid for normal buying next session, but rapid response is needed if foreign selling reverses.",
+    "rationale_kr": "[2026-12-22 KIS 분봉 · 전 거래일 종가 대비] KOSPI -1.03% (09:36 KST) · KOSDAQ -1.24% (09:36 KST)\nS&P 500 +0.66% (2026-12-21 미국 정규장 종가, KIS) · Nasdaq Composite +0.52% (2026-12-21 미국 정규장 종가, KIS) · DJIA +0.45% (2026-12-21 미국 정규장 종가, KIS)\n[2026-12-21 시황] 직전 거래일 종가 대비 — KOSPI +2.72% (2026-12-21T15:30:00+09:00 분봉, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 분봉, KIS) · S&P 500 +1.46% (2026-12-18 미국 정규장 종가, KIS) · Nasdaq Composite +1.92% (2026-12-18 미국 정규장 종가, KIS) · DJIA +1.23% (2026-12-18 미국 정규장 종가, KIS)\n기술적 지표는 긍정적입니다. 현재 기관 매수 모멘텀이 유효한 상황이므로 다음 거래일 정상 매수를 진행하되, 외인 매도 전환 시 빠른 대응이 필요합니다.",
+    "rationale_en": "[2026-12-22 KIS minute bars vs previous close] KOSPI -1.03% (09:36 KST) · KOSDAQ -1.24% (09:36 KST)\nS&P 500 +0.66% (2026-12-21 US session close, KIS) · Nasdaq Composite +0.52% (2026-12-21 US session close, KIS) · DJIA +0.45% (2026-12-21 US session close, KIS)\n[2026-12-21 report] Versus previous close — KOSPI +2.72% (2026-12-21T15:30:00+09:00 minute bar, KIS) · KOSDAQ +1.64% (2026-12-21T15:30:00+09:00 minute bar, KIS) · S&P 500 +1.46% (2026-12-18 US session close, KIS) · Nasdaq Composite +1.92% (2026-12-18 US session close, KIS) · DJIA +1.23% (2026-12-18 US session close, KIS)\nTechnical indicators are positive. Institutional buying of 1.3-1.5 trillion won on 2026-12-21 sustains the market, with semiconductors and auto stocks leading. Current institutional buying momentum is valid for normal buying next session, but rapid response is needed if foreign selling reverses.",
     "input_tokens": 25629,
     "output_tokens": 4360,
     "iterations": 2,
@@ -1905,27 +1918,27 @@
     "news_sources_total": 20,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-21T16:35:45",
+  "generated_at": "2026-12-22T09:36:45",
   "canary": {
-    "as_of": "2026-12-21",
-    "generated_at": "2026-12-21T16:35:08",
+    "as_of": "2026-12-22",
+    "generated_at": "2026-12-22T09:35:48",
     "first_trading_day": "2026-09-29",
-    "live_since": "2026-09-23",
+    "live_since": "2026-09-29",
     "summary": {
       "latest_holdings_count": 1,
-      "today_return_pct": -0.1646,
+      "today_return_pct": 0.0343,
       "today_realized_pl_pct": 0.0,
-      "month_return_pct": 0.3552,
+      "month_return_pct": 0.3896,
       "month_realized_pl_pct": null,
       "realized_pl_30d_pct": 0.0,
-      "cycles_30d": 64,
-      "cycles_held_30d": 63,
+      "cycles_30d": 65,
+      "cycles_held_30d": 64,
       "orders_sent_30d": 0,
       "fills_30d": 0,
       "avg_slippage_bps_30d": 0.0,
       "strategy_version": 2,
-      "month_cash_flow_adjusted_return_pct": 0.3552,
-      "today_cash_flow_adjusted_return_pct": -0.1646
+      "month_cash_flow_adjusted_return_pct": 0.3896,
+      "today_cash_flow_adjusted_return_pct": 0.0343
     },
     "portfolio_index": [
       {
@@ -2216,6 +2229,11 @@
       {
         "date": "2026-12-21",
         "index_value": 97.7955,
+        "holdings_count": null
+      },
+      {
+        "date": "2026-12-22",
+        "index_value": 97.829,
         "holdings_count": null
       }
     ],
@@ -2683,6 +2701,14 @@
         "external_cash_flow": false,
         "return_method": "cash_flow_adjusted_daily_return",
         "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
+      },
+      {
+        "date": "2026-12-22",
+        "return_pct": 0.0343,
+        "realized_pl_pct": 0.0,
+        "external_cash_flow": false,
+        "return_method": "cash_flow_adjusted_daily_return",
+        "return_note": "external_cash_flows_are_subtracted_only_when_recorded"
       }
     ],
     "monthly_profit_loss": [
@@ -2712,9 +2738,9 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 0.3552,
+        "return_pct": 0.3896,
         "realized_pl_pct": null,
-        "trading_days": 15,
+        "trading_days": 16,
         "external_cash_flow": false,
         "excluded_days": 0
       }
@@ -2723,7 +2749,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": 2.627
+        "return_pct": 2.4518
       }
     ],
     "per_symbol_returns": [
@@ -2731,8 +2757,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": 2.627,
-        "total_return_pct": 2.627,
+        "current_return_pct": 2.4518,
+        "total_return_pct": 2.4518,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
@@ -2780,7 +2806,7 @@
     ],
     "nav_integrity": {
       "threshold_pct": 5.0,
-      "checked_points": 58,
+      "checked_points": 59,
       "suspect_count": 0,
       "status": "ok",
       "suspects": [],
@@ -2795,14 +2821,14 @@
     },
     "decision_stats_30d": {
       "window_days": 30,
-      "cycles": 64,
+      "cycles": 65,
       "trade_reviews": 0,
       "approved": 0,
       "rejected": 0,
       "modified": 0,
       "drift_holds": 0,
       "volatility_skips": 0,
-      "backtest_gate_failed": 63,
+      "backtest_gate_failed": 64,
       "stop_loss_triggered": 0
     },
     "account": "canary",
