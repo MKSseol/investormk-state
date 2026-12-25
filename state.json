@@ -1949,10 +1949,10 @@
     "news_sources_total": 45,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-25T09:36:00",
+  "generated_at": "2026-12-25T12:00:51",
   "canary": {
     "as_of": "2026-12-25",
-    "generated_at": "2026-12-25T09:35:23",
+    "generated_at": "2026-12-25T12:00:24",
     "first_trading_day": "2026-09-29",
     "live_since": "2026-09-29",
     "summary": {
