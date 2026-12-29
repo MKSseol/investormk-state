@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T07:33:37Z",
-  "count": 489,
+  "updated_at": "2026-12-29T00:37:01Z",
+  "count": 490,
   "snapshots": [
     {
       "ts": "2026-05-09T01:04:59",
@@ -2935,6 +2935,12 @@
       "as_of": "2026-12-28",
       "schema_version": 7,
       "path": "history/2026/12/state-20261228-163327Z.json"
+    },
+    {
+      "ts": "2026-12-29T09:36:53",
+      "as_of": "2026-12-29",
+      "schema_version": 7,
+      "path": "history/2026/12/state-20261229-093653Z.json"
     }
   ]
 }
