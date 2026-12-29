@@ -830,22 +830,22 @@
     {
       "symbol": "012750",
       "name": "에스원",
-      "return_pct": -10.7143
+      "return_pct": -9.0659
     },
     {
       "symbol": "029460",
       "name": "케이씨",
-      "return_pct": -3.6101
+      "return_pct": -4.5126
     },
     {
       "symbol": "030190",
       "name": "NICE평가정보",
-      "return_pct": 0.7271
+      "return_pct": 0.5593
     },
     {
       "symbol": "068270",
       "name": "셀트리온",
-      "return_pct": 2.6255
+      "return_pct": 3.3205
     }
   ],
   "per_symbol_returns": [
@@ -853,8 +853,8 @@
       "symbol": "012750",
       "name": "에스원",
       "realized_return_pct": 5.4214,
-      "current_return_pct": -10.7143,
-      "total_return_pct": 3.2706,
+      "current_return_pct": -9.0659,
+      "total_return_pct": 3.4972,
       "still_held": true,
       "buy_count": 8,
       "sell_count": 2
@@ -863,8 +863,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "realized_return_pct": null,
-      "current_return_pct": 2.6255,
-      "total_return_pct": 2.6255,
+      "current_return_pct": 3.3205,
+      "total_return_pct": 3.3205,
       "still_held": true,
       "buy_count": 3,
       "sell_count": 0
@@ -873,8 +873,8 @@
       "symbol": "030190",
       "name": "NICE평가정보",
       "realized_return_pct": null,
-      "current_return_pct": 0.7271,
-      "total_return_pct": 0.7271,
+      "current_return_pct": 0.5593,
+      "total_return_pct": 0.5593,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -953,8 +953,8 @@
       "symbol": "029460",
       "name": "케이씨",
       "realized_return_pct": null,
-      "current_return_pct": -3.6101,
-      "total_return_pct": -3.6101,
+      "current_return_pct": -4.5126,
+      "total_return_pct": -4.5126,
       "still_held": true,
       "buy_count": 1,
       "sell_count": 0
@@ -1020,7 +1020,7 @@
       "name": "NICE평가정보",
       "side": "buy",
       "average_filled_price": 17880,
-      "current_price": 18010,
+      "current_price": 17980,
       "order_date": "20261209",
       "order_time": "094205",
       "cancelled": false
@@ -1044,7 +1044,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 218500,
-      "current_price": 221500,
+      "current_price": 223000,
       "order_date": "20261209",
       "order_time": "094122",
       "cancelled": false
@@ -1056,7 +1056,7 @@
       "name": "케이씨",
       "side": "buy",
       "average_filled_price": 55400,
-      "current_price": 53400,
+      "current_price": 52900,
       "order_date": "20261209",
       "order_time": "094051",
       "cancelled": false
@@ -1068,7 +1068,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 109200,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261208",
       "order_time": "094830",
       "cancelled": false
@@ -1140,7 +1140,7 @@
       "name": "에스원",
       "side": "sell",
       "average_filled_price": 106400,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261120",
       "order_time": "093220",
       "cancelled": false
@@ -1152,7 +1152,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 215000,
-      "current_price": 221500,
+      "current_price": 223000,
       "order_date": "20261119",
       "order_time": "143435",
       "cancelled": false
@@ -1164,7 +1164,7 @@
       "name": "셀트리온",
       "side": "buy",
       "average_filled_price": 214000,
-      "current_price": 221500,
+      "current_price": 223000,
       "order_date": "20261117",
       "order_time": "092935",
       "cancelled": false
@@ -1176,7 +1176,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 100000,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261113",
       "order_time": "093713",
       "cancelled": false
@@ -1188,7 +1188,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 99000,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261112",
       "order_time": "094220",
       "cancelled": false
@@ -1200,7 +1200,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 98500,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261111",
       "order_time": "095851",
       "cancelled": false
@@ -1236,7 +1236,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 98200,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261103",
       "order_time": "123408",
       "cancelled": false
@@ -1248,7 +1248,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 97200,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261102",
       "order_time": "093341",
       "cancelled": false
@@ -1260,7 +1260,7 @@
       "name": "에스원",
       "side": "buy",
       "average_filled_price": 97000,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261030",
       "order_time": "093626",
       "cancelled": false
@@ -1284,7 +1284,7 @@
       "name": "에스원",
       "side": "sell",
       "average_filled_price": 94200,
-      "current_price": 97500,
+      "current_price": 99300,
       "order_date": "20261027",
       "order_time": "093417",
       "cancelled": false
@@ -1907,8 +1907,8 @@
       "030190": "[2026-12-28 report] Foreign buying for 5 consecutive days, net buying +28,340 shares in 5 days maintains strength signal — hold existing position",
       "068270": "[2026-12-28 report] Foreign buying for 7 consecutive days, net buying +341,310 shares in 5 days shows strongest strength signal — hold existing position"
     },
-    "rationale_kr": "[2026-12-29 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.37% (09:36 KST) · KOSDAQ +1.07% (09:36 KST)\nS&P 500 -0.16% (2026-12-28 미국 정규장 종가, KIS) · Nasdaq Composite -0.38% (2026-12-28 미국 정규장 종가, KIS) · DJIA -0.11% (2026-12-28 미국 정규장 종가, KIS)\n[2026-12-28 시황] 직전 거래일 종가 대비 — KOSPI -2.05% (2026-12-28T15:30:00+09:00 분봉, KIS) · KOSDAQ +0.07% (2026-12-28T15:30:00+09:00 분봉, KIS) · S&P 500 +0.71% (2026-12-24 미국 정규장 종가, KIS) · Nasdaq Composite +0.63% (2026-12-24 미국 정규장 종가, KIS) · DJIA +0.86% (2026-12-24 미국 정규장 종가, KIS)\n연말 배당락 후 기관 매도 가능성도 대두되어 시장 전체 불확실성이 높습니다. 다만 보유 종목 중 3개(029460, 030190, 068270)는 외인 연속매수 신호가 강하므로 기존 보유는 유지하되, 신규 매수 비중을 축소하고 약세 신호인 012750은 부분 청산을 검토하는 것이 적절합니다.",
-    "rationale_en": "[2026-12-29 KIS minute bars vs previous close] KOSPI +1.37% (09:36 KST) · KOSDAQ +1.07% (09:36 KST)\nS&P 500 -0.16% (2026-12-28 US session close, KIS) · Nasdaq Composite -0.38% (2026-12-28 US session close, KIS) · DJIA -0.11% (2026-12-28 US session close, KIS)\n[2026-12-28 report] Versus previous close — KOSPI -2.05% (2026-12-28T15:30:00+09:00 minute bar, KIS) · KOSDAQ +0.07% (2026-12-28T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.71% (2026-12-24 US session close, KIS) · Nasdaq Composite +0.63% (2026-12-24 US session close, KIS) · DJIA +0.86% (2026-12-24 US session close, KIS)\nInstitutional selling after year-end dividend ex-date also raises market-wide uncertainty. However, 3 of 4 holdings (029460, 030190, 068270) show strong continuous foreign buying signals, so maintaining existing positions while reducing new purchase allocation and considering partial liquidation of 012750 with weakness signals is appropriate.",
+    "rationale_kr": "[2026-12-29 KIS 분봉 · 전 거래일 종가 대비] KOSPI +1.61% (12:01 KST) · KOSDAQ +1.78% (12:01 KST)\nS&P 500 -0.16% (2026-12-28 미국 정규장 종가, KIS) · Nasdaq Composite -0.38% (2026-12-28 미국 정규장 종가, KIS) · DJIA -0.11% (2026-12-28 미국 정규장 종가, KIS)\n[2026-12-28 시황] 직전 거래일 종가 대비 — KOSPI -2.05% (2026-12-28T15:30:00+09:00 분봉, KIS) · KOSDAQ +0.07% (2026-12-28T15:30:00+09:00 분봉, KIS) · S&P 500 +0.71% (2026-12-24 미국 정규장 종가, KIS) · Nasdaq Composite +0.63% (2026-12-24 미국 정규장 종가, KIS) · DJIA +0.86% (2026-12-24 미국 정규장 종가, KIS)\n연말 배당락 후 기관 매도 가능성도 대두되어 시장 전체 불확실성이 높습니다. 다만 보유 종목 중 3개(029460, 030190, 068270)는 외인 연속매수 신호가 강하므로 기존 보유는 유지하되, 신규 매수 비중을 축소하고 약세 신호인 012750은 부분 청산을 검토하는 것이 적절합니다.",
+    "rationale_en": "[2026-12-29 KIS minute bars vs previous close] KOSPI +1.61% (12:01 KST) · KOSDAQ +1.78% (12:01 KST)\nS&P 500 -0.16% (2026-12-28 US session close, KIS) · Nasdaq Composite -0.38% (2026-12-28 US session close, KIS) · DJIA -0.11% (2026-12-28 US session close, KIS)\n[2026-12-28 report] Versus previous close — KOSPI -2.05% (2026-12-28T15:30:00+09:00 minute bar, KIS) · KOSDAQ +0.07% (2026-12-28T15:30:00+09:00 minute bar, KIS) · S&P 500 +0.71% (2026-12-24 US session close, KIS) · Nasdaq Composite +0.63% (2026-12-24 US session close, KIS) · DJIA +0.86% (2026-12-24 US session close, KIS)\nInstitutional selling after year-end dividend ex-date also raises market-wide uncertainty. However, 3 of 4 holdings (029460, 030190, 068270) show strong continuous foreign buying signals, so maintaining existing positions while reducing new purchase allocation and considering partial liquidation of 012750 with weakness signals is appropriate.",
     "input_tokens": 46821,
     "output_tokens": 5237,
     "iterations": 3,
@@ -1986,10 +1986,10 @@
     "news_sources_total": 30,
     "news_provider": "upstarnews_api"
   },
-  "generated_at": "2026-12-29T09:36:53",
+  "generated_at": "2026-12-29T12:01:30",
   "canary": {
     "as_of": "2026-12-29",
-    "generated_at": "2026-12-29T09:35:56",
+    "generated_at": "2026-12-29T12:00:46",
     "first_trading_day": "2026-10-01",
     "live_since": "2026-10-01",
     "summary": {
@@ -2835,7 +2835,7 @@
       {
         "symbol": "030190",
         "name": "NICE평가정보",
-        "return_pct": 5.1372
+        "return_pct": 4.9621
       }
     ],
     "per_symbol_returns": [
@@ -2843,8 +2843,8 @@
         "symbol": "030190",
         "name": "NICE평가정보",
         "realized_return_pct": null,
-        "current_return_pct": 5.1372,
-        "total_return_pct": 5.1372,
+        "current_return_pct": 4.9621,
+        "total_return_pct": 4.9621,
         "still_held": true,
         "buy_count": 1,
         "sell_count": 0
